@@ -736,6 +736,7 @@
 
     // 自動計算並渲染統計膠囊與三大主題篩選按鈕
     function renderHeroStatsAndQuickPills() {
+      SONGS_DATA.forEach(s => { if (s.hasDynamicTab) s.hasTab = true; });
       const totalCount = SONGS_DATA.length;
       const tabCount = SONGS_DATA.filter(s => s.hasTab).length;
       const dynamicTabCount = SONGS_DATA.filter(s => s.hasDynamicTab).length;
