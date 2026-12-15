@@ -259,8 +259,8 @@
             </label>
             <select id="sort-select" onchange="handleSortChange()"
                     class="w-full sm:w-auto px-3.5 py-2.5 rounded-xl bg-wood-bg border border-wood-border text-xs sm:text-sm font-medium text-wood-text focus:outline-none focus:border-wood-accent cursor-pointer">
+              <option value="popular" selected>熱門點閱排行 (高 → 低)</option>
               <option value="newest">最新發布 (新 → 舊)</option>
-              <option value="popular">熱門點閱排行 (高 → 低)</option>
               <option value="oldest">最早作品 (舊 → 新)</option>
             </select>
           </div>
@@ -711,7 +711,7 @@
      * ============================================================================
      */
     let currentCategory = "全部作品";
-    let currentSort = "newest";
+    let currentSort = "popular";
     let currentPage = 1;
     const ITEMS_PER_PAGE = 12;
     let currentSong = null;
