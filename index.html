@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="吳聲硯｜指彈吉他 Fingerstyle & Life 個人作品集與旅遊日誌。收錄多首華語流行、動漫配樂、西洋影劇木吉他指彈改編、動態六線譜與外景足跡。" />
   <title>吳聲硯｜指彈吉他 Fingerstyle &amp; Life</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -24,29 +25,29 @@
           },
           colors: {
             wood: {
-              bg: '#FAF6F0',         // 溫潤米白紙張底色
+              bg: '#FAF7F2',         // 溫潤米白紙張底色
               surface: '#FFFFFF',    // 卡片純白底色
               subtle: '#F3ECE2',     // 淺木紋區塊色
-              border: '#E6DDD0',     // 柔和木質邊框
-              text: '#2C241E',       // 深焙咖啡主文字
-              muted: '#73655B',      // 暖灰次要文字
-              accent: '#9A5B25',     // 紅雪松木吉他強調色
-              accentHover: '#7C471B',
+              border: '#EAE2D6',     // 柔和木質邊框
+              text: '#2C221E',       // 深焙咖啡主文字
+              muted: '#6E6259',      // 暖灰次要文字
+              accent: '#8B5A2B',     // 紅雪松木吉他強調色
+              accentHover: '#6F451E',
             }
           }
         }
       }
     }
   </script>
-  <!-- 內建基礎防跑版 CSS：確保在任何網路或預覽環境下版面都不會散掉 -->
+  <!-- 內建防跑版與響應式保護 CSS -->
   <style>
     *, *::before, *::after {
       box-sizing: border-box;
     }
     body {
       margin: 0;
-      background-color: #FAF6F0;
-      color: #2C241E;
+      background-color: #FAF7F2;
+      color: #2C221E;
       font-family: "Inter", "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
@@ -62,14 +63,14 @@
       height: 8px;
     }
     ::-webkit-scrollbar-track {
-      background: #FAF6F0;
+      background: #FAF7F2;
     }
     ::-webkit-scrollbar-thumb {
       background: #D6C9B8;
       border-radius: 4px;
     }
     ::-webkit-scrollbar-thumb:hover {
-      background: #9A5B25;
+      background: #8B5A2B;
     }
     .fade-in {
       animation: fadeIn 0.25s ease-out forwards;
@@ -83,16 +84,16 @@
       border-radius: 16px !important;
       padding: 0 !important;
       overflow: hidden;
-      box-shadow: 0 10px 25px -5px rgba(44, 36, 30, 0.22) !important;
-      border: 1px solid #E6DDD0;
+      box-shadow: 0 10px 25px -5px rgba(44, 34, 30, 0.22) !important;
+      border: 1px solid #EAE2D6;
     }
     .leaflet-popup-content {
       margin: 0 !important;
-      width: 256px !important;
+      width: 260px !important;
       font-family: "Inter", "Noto Sans TC", sans-serif;
     }
     .guitar-pin {
-      background: #9A5B25;
+      background: #8B5A2B;
       color: #FFFFFF;
       border: 3px solid #FFFFFF;
       border-radius: 9999px;
@@ -104,7 +105,7 @@
     }
     .guitar-pin:hover {
       transform: scale(1.15);
-      background: #7C471B;
+      background: #6F451E;
     }
   </style>
 </head>
@@ -128,19 +129,18 @@
         </div>
       </a>
 
-      <!-- 桌面版導覽選單 (求譜許願池優先於琴聲地圖) -->
+      <!-- 桌面版導覽選單 -->
       <nav class="hidden md:flex items-center gap-5 lg:gap-6 text-sm font-medium shrink-0">
-        <a href="#home" onclick="navigateTo('home'); return false;" id="nav-home" class="nav-link text-wood-accent font-bold transition hover:text-wood-accent">所有作品</a>
+        <a href="#home" onclick="navigateTo('home'); return false;" id="nav-home" class="nav-link text-wood-accent font-bold transition hover:text-wood-accent">全部作品</a>
         <a href="#request" onclick="navigateTo('request'); return false;" id="nav-request" class="nav-link text-wood-muted transition hover:text-wood-accent flex items-center gap-1.5">
           <span>📄</span> 求譜許願池
         </a>
         <a href="#map" onclick="navigateTo('map'); return false;" id="nav-map" class="nav-link text-wood-muted transition hover:text-wood-accent flex items-center gap-1.5">
           <span>🗺️</span> 琴聲地圖
         </a>
-        <a href="#about" onclick="navigateTo('about'); return false;" id="nav-about" class="nav-link text-wood-muted transition hover:text-wood-accent">關於頻道</a>
         <a href="https://www.youtube.com/channel/UCMQ-fkl-9HyYbDKI02YbKtA" target="_blank" rel="noopener noreferrer"
            class="ml-1 px-4 py-2 rounded-full bg-[#FF0000] hover:bg-[#D90000] text-white text-xs font-bold shadow-sm transition flex items-center gap-1.5">
-          <i data-lucide="youtube" class="w-4 h-4"></i> 訂閱頻道
+          <i data-lucide="youtube" class="w-4 h-4"></i> YouTube 頻道
         </a>
       </nav>
 
@@ -161,21 +161,18 @@
     <!-- 手機版展開選單 -->
     <div id="mobile-menu" class="hidden md:hidden bg-wood-surface border-b border-wood-border px-4 py-4 space-y-2 shadow-lg">
       <a href="#home" onclick="navigateTo('home'); toggleMobileMenu(); return false;" class="flex items-center gap-2.5 py-2.5 px-3 rounded-xl font-medium text-wood-text hover:bg-wood-subtle">
-        <i data-lucide="disc" class="w-4 h-4 text-wood-accent"></i> 所有作品 (72)
+        <i data-lucide="disc" class="w-4 h-4 text-wood-accent"></i> 全部作品
       </a>
       <a href="#request" onclick="navigateTo('request'); toggleMobileMenu(); return false;" class="flex items-center gap-2.5 py-2.5 px-3 rounded-xl font-medium text-wood-text hover:bg-wood-subtle">
-        <span>📄</span> 求譜許願池 (Google 表單)
+        <span>📄</span> 求譜許願池
       </a>
       <a href="#map" onclick="navigateTo('map'); toggleMobileMenu(); return false;" class="flex items-center gap-2.5 py-2.5 px-3 rounded-xl font-medium text-wood-text hover:bg-wood-subtle">
-        <span>🗺️</span> 琴聲地圖 (22 處旅遊足跡)
-      </a>
-      <a href="#about" onclick="navigateTo('about'); toggleMobileMenu(); return false;" class="flex items-center gap-2.5 py-2.5 px-3 rounded-xl font-medium text-wood-text hover:bg-wood-subtle">
-        <i data-lucide="user" class="w-4 h-4 text-wood-accent"></i> 關於頻道
+        <span>🗺️</span> 琴聲地圖
       </a>
       <div class="pt-2 border-t border-wood-border">
         <a href="https://www.youtube.com/channel/UCMQ-fkl-9HyYbDKI02YbKtA" target="_blank" rel="noopener noreferrer"
            class="w-full py-2.5 rounded-xl bg-[#FF0000] text-white text-sm font-bold flex items-center justify-center gap-2">
-          <i data-lucide="youtube" class="w-4 h-4"></i> 前往 YouTube 頻道 (1,590+ 訂閱)
+          <i data-lucide="youtube" class="w-4 h-4"></i> 前往 YouTube 頻道
         </a>
       </div>
     </div>
@@ -190,21 +187,21 @@
       <div class="bg-wood-surface rounded-2xl p-5 sm:p-8 border border-wood-border shadow-sm flex flex-col sm:flex-row items-center sm:items-start gap-5 sm:gap-6">
         <!-- 木吉他主題頭像 -->
         <div class="relative shrink-0">
-          <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden border-4 border-wood-subtle shadow-md bg-[#2C241E] flex items-center justify-center">
+          <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden border-4 border-wood-subtle shadow-md bg-[#2C221E] flex items-center justify-center">
             <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
               <defs>
                 <linearGradient id="cedarGrad" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stop-color="#9A5B25"/>
+                  <stop offset="0%" stop-color="#8B5A2B"/>
                   <stop offset="100%" stop-color="#3E2415"/>
                 </linearGradient>
               </defs>
               <rect width="120" height="120" fill="url(#cedarGrad)"/>
               <ellipse cx="64" cy="76" rx="22" ry="17" transform="rotate(-18 64 76)" fill="#E6B87A" stroke="#5C3618" stroke-width="2"/>
               <ellipse cx="47" cy="82" rx="15" ry="12" transform="rotate(-18 47 82)" fill="#E6B87A" stroke="#5C3618" stroke-width="2"/>
-              <circle cx="58" cy="78" r="5.5" fill="#2C241E"/>
+              <circle cx="58" cy="78" r="5.5" fill="#2C221E"/>
               <rect x="74" y="64" width="34" height="5" rx="2" transform="rotate(-18 74 64)" fill="#4A2C18"/>
-              <text x="22" y="38" fill="#FAF6F0" opacity="0.85" font-size="16" font-family="serif">♪</text>
-              <text x="86" y="34" fill="#FAF6F0" opacity="0.7" font-size="14" font-family="serif">♫</text>
+              <text x="22" y="38" fill="#FAF7F2" opacity="0.85" font-size="16" font-family="serif">♪</text>
+              <text x="86" y="34" fill="#FAF7F2" opacity="0.7" font-size="14" font-family="serif">♫</text>
             </svg>
           </div>
           <span class="absolute -bottom-1 -right-1 bg-wood-accent text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow">
@@ -212,7 +209,7 @@
           </span>
         </div>
 
-        <!-- 介紹文字與行動按鈕 (求譜許願池優先) -->
+        <!-- 介紹文字與行動按鈕 -->
         <div class="text-center sm:text-left flex-grow space-y-3">
           <div>
             <span class="text-xs font-bold tracking-widest uppercase text-wood-accent">Fingerstyle Guitar・Music・Travel</span>
@@ -221,68 +218,57 @@
             </h1>
           </div>
           <p class="text-wood-muted text-sm sm:text-base leading-relaxed max-w-3xl">
-            用木吉他獨奏記錄每一首觸動人心的旋律，以及背著琴走過的風景。這裡收錄了頻道全部 72 支指彈改編與動態六線譜示範，一首曲子一篇筆記，歡迎直接索取指彈譜、跟著動態譜練習，或探索各地旅遊足跡！
+            用木吉他獨奏記錄每一首觸動人心的旋律，以及背著琴走過的風景。一首曲子一篇筆記，歡迎免費索取指彈譜、跟著動態六線譜練習，或點擊地圖探索各地旅遊足跡！
           </p>
 
-          <!-- 統計膠囊 -->
-          <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 pt-0.5">
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-wood-subtle text-wood-text text-xs font-bold">
-              🎵 72 首公開作品
-            </span>
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-bold">
-              📄 43 份可索取指彈譜
-            </span>
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-50 text-sky-800 border border-sky-200 text-xs font-bold">
-              🎬 22 支動態指彈譜
-            </span>
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 text-amber-900 border border-amber-200 text-xs font-bold">
-              📍 22 處旅遊足跡
-            </span>
+          <!-- 自動計算統計膠囊 -->
+          <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 pt-0.5" id="hero-stats-pills">
+            <!-- 由 JS 依據 SONGS_DATA 自動計算生成 -->
           </div>
 
-          <!-- 主視覺 CTA 按鈕：求譜許願池優先於探索琴聲地圖 -->
-          <div class="pt-1 flex flex-wrap items-center justify-center sm:justify-start gap-3">
+          <!-- 主視覺 CTA 按鈕：1) 求譜許願池 2) 探索琴聲地圖 -->
+          <div class="pt-1.5 flex flex-wrap items-center justify-center sm:justify-start gap-3">
             <button onclick="navigateTo('request')" class="px-5 py-2.5 rounded-xl bg-wood-accent hover:bg-wood-accentHover text-white text-sm font-bold shadow-sm transition flex items-center gap-2">
               <span>📄</span> 求譜許願池
             </button>
-            <button onclick="navigateTo('map')" class="px-5 py-2.5 rounded-xl bg-wood-subtle hover:bg-wood-border text-wood-text text-sm font-bold transition flex items-center gap-2">
+            <button onclick="navigateTo('map')" class="px-5 py-2.5 rounded-xl bg-white hover:bg-wood-subtle text-wood-text border border-wood-border text-sm font-bold transition flex items-center gap-2">
               <span>🗺️</span> 探索琴聲地圖
             </button>
           </div>
         </div>
       </div>
 
-      <!-- 搜尋與三大主題篩選列 -->
+      <!-- 搜尋、動態排序與多標籤篩選列 -->
       <div class="bg-wood-surface rounded-2xl p-4 sm:p-5 border border-wood-border shadow-sm space-y-4">
-        <!-- 關鍵字搜尋框 -->
-        <div class="relative w-full">
-          <i data-lucide="search" class="w-4 h-4 absolute left-4 top-1/2 -translate-y-1/2 text-wood-muted"></i>
-          <input type="text" id="search-input" oninput="handleFilterChange()"
-                 placeholder="搜尋歌名、原唱、最近彈什麼 EP、或旅遊地名（清大、南寮、鎌倉、金門）..."
-                 class="w-full pl-11 pr-10 py-2.5 rounded-xl bg-wood-bg border border-wood-border text-sm text-wood-text placeholder-wood-muted/70 focus:outline-none focus:border-wood-accent focus:ring-2 focus:ring-wood-accent/20 transition">
-          <button id="clear-search-btn" onclick="clearSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-wood-muted hover:text-wood-text p-1">
-            <i data-lucide="x-circle" class="w-4 h-4"></i>
-          </button>
+        <!-- 搜尋框 + 排序下拉選單 -->
+        <div class="flex flex-col sm:flex-row gap-3">
+          <div class="relative flex-grow">
+            <i data-lucide="search" class="w-4 h-4 absolute left-4 top-1/2 -translate-y-1/2 text-wood-muted"></i>
+            <input type="text" id="search-input" oninput="handleFilterChange()"
+                   placeholder="搜尋歌名、原唱、最近彈什麼 EP、或旅遊地名（清大、南寮、鎌倉、金門）..."
+                   class="w-full pl-11 pr-10 py-2.5 rounded-xl bg-wood-bg border border-wood-border text-sm text-wood-text placeholder-wood-muted/70 focus:outline-none focus:border-wood-accent focus:ring-2 focus:ring-wood-accent/20 transition">
+            <button id="clear-search-btn" onclick="clearSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-wood-muted hover:text-wood-text p-1" aria-label="清除搜尋">
+              <i data-lucide="x-circle" class="w-4 h-4"></i>
+            </button>
+          </div>
+
+          <!-- 動態排序選單 -->
+          <div class="flex items-center gap-2 shrink-0">
+            <label for="sort-select" class="text-xs font-bold text-wood-muted whitespace-nowrap flex items-center gap-1">
+              <i data-lucide="arrow-up-down" class="w-3.5 h-3.5 text-wood-accent"></i> 排序方式：
+            </label>
+            <select id="sort-select" onchange="handleSortChange()"
+                    class="w-full sm:w-auto px-3.5 py-2.5 rounded-xl bg-wood-bg border border-wood-border text-xs sm:text-sm font-medium text-wood-text focus:outline-none focus:border-wood-accent cursor-pointer">
+              <option value="newest">最新發布 (新 → 舊)</option>
+              <option value="popular">熱門點閱排行 (高 → 低)</option>
+              <option value="oldest">最早作品 (舊 → 新)</option>
+            </select>
+          </div>
         </div>
 
-        <!-- 三大主題篩選膠囊（移除「僅」字，支援可點擊切換與多選疊加） -->
-        <div class="flex flex-wrap items-center gap-2.5">
-          <span class="text-xs font-bold text-wood-muted mr-0.5">主題篩選：</span>
-
-          <button type="button" id="pill-hasTab" onclick="toggleQuickFilter('hasTab')"
-                  class="px-3.5 py-2 rounded-xl border border-wood-border bg-wood-bg text-wood-text text-xs sm:text-sm font-medium transition flex items-center gap-1.5 hover:border-wood-accent">
-            <span>📄</span> <span>可索取指彈譜 (43)</span>
-          </button>
-
-          <button type="button" id="pill-hasDynamicTab" onclick="toggleQuickFilter('hasDynamicTab')"
-                  class="px-3.5 py-2 rounded-xl border border-wood-border bg-wood-bg text-wood-text text-xs sm:text-sm font-medium transition flex items-center gap-1.5 hover:border-wood-accent">
-            <span>🎬</span> <span>動態指彈譜 (22)</span>
-          </button>
-
-          <button type="button" id="pill-outdoor" onclick="toggleQuickFilter('outdoor')"
-                  class="px-3.5 py-2 rounded-xl border border-wood-border bg-wood-bg text-wood-text text-xs sm:text-sm font-medium transition flex items-center gap-1.5 hover:border-wood-accent">
-            <span>📍</span> <span>旅遊足跡 (22)</span>
-          </button>
+        <!-- 三大主題快速篩選膠囊（無「僅」字） -->
+        <div class="flex flex-wrap items-center gap-2.5" id="quick-filter-pills">
+          <!-- 由 JS 動態填入數量與事件 -->
         </div>
 
         <!-- 曲風與系列分類標籤列 -->
@@ -296,7 +282,7 @@
         <p id="result-count" class="font-medium">載入作品中...</p>
         <span class="text-xs flex items-center gap-1">
           <i data-lucide="sparkles" class="w-3.5 h-3.5 text-wood-accent"></i>
-          點擊任一作品卡片即可開啟獨立文章、觀看影片與旅途筆記
+          點擊任一卡片即可觀看影片、編曲筆記與外景故事
         </span>
       </div>
 
@@ -316,7 +302,7 @@
           <i data-lucide="search-x" class="w-7 h-7"></i>
         </div>
         <h3 class="text-lg font-bold text-wood-text">找不到符合條件的作品</h3>
-        <p class="text-sm text-wood-muted max-w-md mx-auto">試試看更換其他關鍵字、取消點選上方主題篩選標籤，或切換回「全部」分類。</p>
+        <p class="text-sm text-wood-muted max-w-md mx-auto">試試看更換其他關鍵字、取消點選上方主題篩選標籤，或切換回「全部作品」分類。</p>
         <button onclick="resetFilters()" class="mt-2 px-5 py-2.5 rounded-xl bg-wood-accent text-white text-sm font-medium hover:bg-wood-accentHover transition">
           重設所有篩選條件
         </button>
@@ -340,13 +326,13 @@
           <!-- 區域快速跳轉按鈕 -->
           <div class="flex flex-wrap items-center gap-2 shrink-0">
             <button onclick="flyToRegion('hsinchu')" class="px-3.5 py-2 rounded-xl bg-wood-subtle hover:bg-wood-accent hover:text-white text-wood-text text-xs font-bold transition">
-              📍 新竹校園與海線 (15)
+              📍 新竹校園與海線
             </button>
-            <button onclick="flyToRegion('north_kinmen')" class="px-3.5 py-2 rounded-xl bg-wood-subtle hover:bg-wood-accent hover:text-white text-wood-text text-xs font-bold transition">
-              📍 北部與金門 (6)
+            <button onclick="flyToRegion('north')" class="px-3.5 py-2 rounded-xl bg-wood-subtle hover:bg-wood-accent hover:text-white text-wood-text text-xs font-bold transition">
+              📍 北部與金門
             </button>
-            <button onclick="flyToRegion('kamakura')" class="px-3.5 py-2 rounded-xl bg-wood-subtle hover:bg-wood-accent hover:text-white text-wood-text text-xs font-bold transition">
-              🇯🇵 日本鎌倉 (1)
+            <button onclick="flyToRegion('japan')" class="px-3.5 py-2 rounded-xl bg-wood-subtle hover:bg-wood-accent hover:text-white text-wood-text text-xs font-bold transition">
+              🇯🇵 日本鎌倉
             </button>
             <button onclick="flyToRegion('all')" class="px-3.5 py-2 rounded-xl border border-wood-border hover:bg-wood-bg text-wood-muted text-xs font-medium transition">
               🌏 全景總覽
@@ -379,29 +365,29 @@
       <!-- 頂部返回與分享列 -->
       <div class="flex flex-wrap items-center justify-between gap-3">
         <button onclick="navigateTo('home')" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-wood-surface border border-wood-border text-sm font-medium text-wood-text hover:bg-wood-subtle transition shadow-sm">
-          <i data-lucide="arrow-left" class="w-4 h-4 text-wood-accent"></i> 返回所有作品列表
+          <i data-lucide="arrow-left" class="w-4 h-4 text-wood-accent"></i> 返回全部作品
         </button>
         <div class="flex flex-wrap items-center gap-2">
           <button id="article-jump-map-btn" onclick="jumpToSongOnMap()" class="hidden inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200 text-xs font-bold text-amber-900 transition">
             <span>🗺️</span> 在琴聲地圖上查看位置
           </button>
           <button onclick="copyArticleLink()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-wood-subtle hover:bg-wood-border text-xs font-medium text-wood-text transition">
-            <i data-lucide="link" class="w-3.5 h-3.5 text-wood-accent"></i> 複製本篇文章網址
+            <i data-lucide="link" class="w-3.5 h-3.5 text-wood-accent"></i> 複製文章網址
           </button>
         </div>
       </div>
 
-      <!-- 動態指彈譜提示橫幅 (若有動態譜才顯示) -->
+      <!-- 動態指彈譜提示橫幅 -->
       <div id="article-dynamictab-banner" class="hidden bg-sky-50 border border-sky-200 rounded-2xl px-4 sm:px-5 py-3 flex items-center gap-3 text-xs sm:text-sm text-sky-950 font-medium shadow-sm">
         <span class="w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center shrink-0 text-sm">🎬</span>
         <span>本支影片內含<strong>同步動態六線譜（TAB）</strong>，可直接跟著影片畫面分段視譜練習！</span>
       </div>
 
-      <!-- 外景拍攝地橫幅 Pill (若有地點才顯示) -->
+      <!-- 外景拍攝地橫幅 Pill -->
       <div id="article-location-banner" class="hidden bg-gradient-to-r from-amber-50 to-wood-subtle border border-amber-200/80 rounded-2xl px-4 sm:px-5 py-3.5 flex flex-wrap items-center justify-between gap-3 shadow-sm">
         <div class="flex items-center gap-2.5 text-xs sm:text-sm font-bold text-amber-950">
           <span class="w-8 h-8 rounded-full bg-wood-accent text-white flex items-center justify-center shrink-0">📍</span>
-          <span id="article-location-banner-text">外景拍攝地：新竹市 清華大學大草坪</span>
+          <span id="article-location-banner-text">外景拍攝地</span>
         </div>
         <button onclick="jumpToSongOnMap()" class="text-xs font-bold text-wood-accent hover:underline flex items-center gap-1">
           前往琴聲地圖查看座標 →
@@ -417,28 +403,16 @@
                   allowfullscreen></iframe>
         </div>
 
-        <!-- 預覽環境外連備援提示條 -->
-        <div class="bg-wood-subtle/80 px-4 sm:px-6 py-2.5 border-b border-wood-border flex flex-wrap items-center justify-between gap-2 text-xs text-wood-muted">
-          <span>若在預覽視窗中無法直接播放，部署至 GitHub Pages 後即可正常播放，或直接開啟原片：</span>
-          <a id="article-direct-yt-link" href="#" target="_blank" rel="noopener noreferrer"
-             class="inline-flex items-center gap-1 font-bold text-[#FF0000] hover:underline">
-            <i data-lucide="external-link" class="w-3.5 h-3.5"></i> 在 YouTube 上觀看原片
-          </a>
-        </div>
-
         <!-- 文章文字與互動區 -->
         <div class="p-5 sm:p-8 space-y-6">
           <div class="space-y-3 border-b border-wood-border pb-6">
             <div class="flex flex-wrap items-center gap-2">
               <span id="article-category" class="px-3 py-1 rounded-full bg-wood-accent/15 text-wood-accent text-xs font-bold">分類</span>
-              <span id="article-tab-badge" class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold inline-flex items-center gap-1">
+              <span id="article-tab-badge" class="hidden px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold inline-flex items-center gap-1">
                 📄 可索取指彈譜
               </span>
               <span id="article-dynamictab-badge" class="hidden px-3 py-1 rounded-full bg-sky-100 text-sky-800 text-xs font-bold inline-flex items-center gap-1">
                 🎬 動態指彈譜
-              </span>
-              <span id="article-no-tab-badge" class="hidden px-3 py-1 rounded-full bg-stone-100 text-stone-600 text-xs font-medium">
-                純演奏分享（暫無製譜）
               </span>
               <span id="article-outdoor-badge" class="hidden px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold">
                 📍 旅遊足跡
@@ -448,9 +422,16 @@
             <h1 id="article-title" class="text-xl sm:text-2xl md:text-3xl font-bold text-wood-text leading-snug">
               歌曲標題
             </h1>
-            <p id="article-artist" class="text-sm font-medium text-wood-muted">
-              原唱歌手
-            </p>
+
+            <!-- 發布日期與觀看次數資訊列 -->
+            <div class="flex flex-wrap items-center gap-4 text-xs sm:text-sm font-medium text-wood-muted">
+              <span id="article-date" class="inline-flex items-center gap-1.5">
+                <i data-lucide="calendar" class="w-4 h-4 text-wood-accent"></i> 2024.01.01
+              </span>
+              <span id="article-views" class="inline-flex items-center gap-1.5">
+                <i data-lucide="eye" class="w-4 h-4 text-wood-accent"></i> 0 次觀看
+              </span>
+            </div>
           </div>
 
           <!-- 🎸 編曲與彈奏筆記 -->
@@ -463,94 +444,67 @@
             </div>
           </div>
 
-          <!-- 📷 外景與旅途隨筆（支援多張照片＋圖說＋長篇遊記） -->
+          <!-- 📷 外景與旅途隨筆（僅在有地點、有 travelNote 或有 photos 時才顯示，絕不出現開發者提示框） -->
           <div id="article-travel-section" class="hidden space-y-4">
             <h2 class="text-base font-bold text-wood-text flex items-center gap-2">
               <span>📷</span> 外景與旅途隨筆
             </h2>
-            <div class="bg-gradient-to-br from-[#FAF3E8] to-[#F3E8D8] rounded-2xl p-5 sm:p-6 border border-amber-200/80 space-y-5">
-              <!-- 地點標題與旅途心情長文 -->
-              <div class="space-y-2">
-                <div class="inline-flex items-center gap-1.5 text-xs font-bold text-wood-accent">
-                  <i data-lucide="compass" class="w-4 h-4"></i>
-                  <span id="travel-location-title">拍攝地點紀錄</span>
-                </div>
-                <p id="travel-story-text" class="text-sm sm:text-base text-wood-text/90 leading-relaxed whitespace-pre-line">
-                  旅途隨筆內容...
-                </p>
+            <div class="bg-gradient-to-br from-[#FAF3E8] to-[#F3E8D8] rounded-2xl p-5 sm:p-6 border border-amber-200/80 space-y-4">
+              <div id="travel-location-header" class="inline-flex items-center gap-1.5 text-xs font-bold text-wood-accent">
+                <i data-lucide="compass" class="w-4 h-4"></i>
+                <span id="travel-location-title">拍攝地點紀錄</span>
               </div>
 
-              <!-- 多張旅遊照片畫廊區 (若尚未上傳照片，會顯示溫馨預留卡) -->
-              <div id="travel-photos-gallery" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <!-- 由 JS 動態渲染真實照片或預留提示 -->
-              </div>
+              <!-- 旅途隨筆段落（僅在有 travelNote 時渲染） -->
+              <p id="travel-story-text" class="hidden text-sm sm:text-base text-wood-text/90 leading-relaxed whitespace-pre-line"></p>
+
+              <!-- 多張旅遊照片畫廊區（僅在有 photos 時渲染） -->
+              <div id="travel-photos-gallery" class="hidden grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
             </div>
           </div>
 
           <!-- 標籤列 -->
-          <div id="article-tags" class="flex flex-wrap items-center gap-2">
-            <!-- JS 動態生成 -->
-          </div>
+          <div id="article-tags" class="flex flex-wrap items-center gap-2"></div>
 
-          <!-- 雙行動按鈕區：🎼 指彈譜索取 + 💬 留言與琴友討論 -->
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
-            <!-- 🎼 指彈譜索取 -->
-            <div class="bg-gradient-to-br from-[#F6ECE0] to-[#EFE1D0] rounded-2xl p-5 border border-wood-accent/30 flex flex-col justify-between gap-4">
-              <div class="space-y-1">
-                <h3 class="font-bold text-wood-text text-base flex items-center gap-2">
-                  <span>🎼</span> <span id="tab-box-heading">指彈譜索取</span>
-                </h3>
-                <p id="tab-box-desc" class="text-xs text-wood-muted leading-relaxed">
-                  訂閱 YouTube 頻道並填寫 Google 表單，系統會自動為你帶入這首曲名！
-                </p>
-              </div>
-              <button onclick="openRequestWithSong()"
-                      class="w-full py-2.5 px-4 rounded-xl bg-wood-accent hover:bg-wood-accentHover text-white font-bold text-sm shadow-sm transition flex items-center justify-center gap-2">
-                <i data-lucide="send" class="w-4 h-4"></i>
-                <span id="tab-box-btn-label">前往 Google 表單索取此曲樂譜</span>
-              </button>
+          <!-- 索取指彈譜行動卡片 -->
+          <div id="article-tab-callout" class="bg-gradient-to-br from-[#F6ECE0] to-[#EFE1D0] rounded-2xl p-5 sm:p-6 border border-wood-accent/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div class="space-y-1">
+              <h3 class="font-bold text-wood-text text-base flex items-center gap-2">
+                <span>🎼</span> <span id="tab-box-heading">免費索取此曲指彈譜</span>
+              </h3>
+              <p id="tab-box-desc" class="text-xs sm:text-sm text-wood-muted leading-relaxed">
+                填寫求譜許願池表單留下信箱與曲名，我會抽空將整理好的指彈譜寄給你！
+              </p>
             </div>
-
-            <!-- 💬 YouTube 原始留言導流 -->
-            <div class="bg-wood-bg rounded-2xl p-5 border border-wood-border flex flex-col justify-between gap-4">
-              <div class="space-y-1">
-                <h3 class="font-bold text-wood-text text-base flex items-center gap-2">
-                  <span>💬</span> <span id="yt-comments-heading">前往 YouTube 觀看原始留言與討論</span>
-                </h3>
-                <p class="text-xs text-wood-muted leading-relaxed">
-                  想看歷年琴友的討論、指法提問，或直接在影片下方留言給我，歡迎前往 YouTube 原始討論串！
-                </p>
-              </div>
-              <a id="article-yt-comments-btn" href="#" target="_blank" rel="noopener noreferrer"
-                 class="w-full py-2.5 px-4 rounded-xl bg-white hover:bg-wood-subtle text-wood-text border border-wood-border font-bold text-sm shadow-sm transition flex items-center justify-center gap-2">
-                <i data-lucide="youtube" class="w-4 h-4 text-[#FF0000]"></i>
-                <span id="yt-comments-btn-label">前往 YouTube 觀看原始留言與討論</span>
-              </a>
-            </div>
+            <button onclick="navigateTo('request')"
+                    class="w-full sm:w-auto shrink-0 py-3 px-5 rounded-xl bg-wood-accent hover:bg-wood-accentHover text-white font-bold text-sm shadow-sm transition flex items-center justify-center gap-2">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span id="tab-box-btn-label">📄 免費索取此曲指彈譜</span>
+            </button>
           </div>
         </div>
       </article>
 
-      <!-- 💬 網站獨立留言板預留區塊 (Giscus / Disqus Ready) -->
-      <div class="bg-wood-surface rounded-2xl p-5 sm:p-8 border border-wood-border shadow-sm space-y-4">
-        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-wood-border pb-4">
-          <div class="flex items-center gap-2">
-            <span>💬</span>
-            <h2 class="text-lg font-bold text-wood-text">留言與琴友討論區</h2>
+      <!-- 💬 琴友交流與留言區（乾淨訪客介面，絕無開發者設定提示） -->
+      <div class="bg-wood-surface rounded-2xl p-5 sm:p-8 border border-wood-border shadow-sm space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-1">
+            <h2 class="text-lg font-bold text-wood-text flex items-center gap-2">
+              <span>💬</span> 琴友交流與留言
+            </h2>
+            <p class="text-xs sm:text-sm text-wood-muted leading-relaxed">
+              想討論這首曲子的指法細節、分享你的練琴心得，或看看歷年琴友的留言，歡迎直接前往 YouTube 影片下方留言給我！
+            </p>
           </div>
-          <span class="text-xs bg-wood-subtle text-wood-muted px-3 py-1 rounded-full font-medium">
-            Giscus / Disqus 留言外掛就緒
-          </span>
+          <a id="article-yt-comments-btn" href="#" target="_blank" rel="noopener noreferrer"
+             class="shrink-0 py-3 px-5 rounded-xl bg-[#FF0000] hover:bg-[#D90000] text-white font-bold text-sm shadow-sm transition flex items-center justify-center gap-2">
+            <i data-lucide="youtube" class="w-4 h-4"></i>
+            <span>前往 YouTube 影片下方留言</span>
+          </a>
         </div>
 
-        <div class="bg-wood-bg/80 rounded-xl p-5 sm:p-6 border border-dashed border-wood-border text-center space-y-2">
-          <p class="text-sm font-medium text-wood-text">
-            部署至 GitHub Pages 後，此區塊將自動載入真實訪客留言板（支援 GitHub 帳號或 Disqus 留言）。
-          </p>
-          <p class="text-xs text-wood-muted max-w-xl mx-auto leading-relaxed">
-            每篇文章會依據獨立網址 Hash（<code id="giscus-term-preview" class="bg-white px-1.5 py-0.5 rounded border text-wood-accent">#song/...</code>）建立專屬討論串，互不干擾。
-          </p>
-        </div>
+        <!-- 選用：若未來設定了 GISCUS_CONFIG，此容器會自動載入網站內嵌留言板；未設定時完全隱藏 -->
+        <div id="giscus-container" class="hidden pt-4 border-t border-wood-border"></div>
       </div>
     </section>
 
@@ -559,129 +513,35 @@
       <div class="bg-wood-surface rounded-2xl p-5 sm:p-8 border border-wood-border shadow-sm space-y-6">
         <div class="border-b border-wood-border pb-5 space-y-2">
           <span class="inline-block px-3 py-1 rounded-full bg-wood-accent/15 text-wood-accent text-xs font-bold">
-            📄 Google 表單求譜與點歌專區
+            📄 求譜與點歌許願池
           </span>
-          <h1 class="text-2xl sm:text-3xl font-bold text-wood-text">指彈譜索取與求譜許願池</h1>
+          <h1 class="text-2xl sm:text-3xl font-bold text-wood-text">指彈譜索取與點歌許願池</h1>
           <p class="text-sm sm:text-base text-wood-muted leading-relaxed">
-            只要訂閱我的 <a href="https://www.youtube.com/channel/UCMQ-fkl-9HyYbDKI02YbKtA" target="_blank" class="text-wood-accent underline font-medium">YouTube 頻道</a> 並分享喜歡的影片，填寫下方表單留下你的 E-mail 與想索取的曲名，我會盡快把編好的指彈譜寄給你！
+            歡迎索取頻道裡整理好的指彈譜，或留言許願你想聽的新歌改編！填寫下方表單留下你的 E-mail 與曲名，收到登記後我會抽空將樂譜寄送到你的信箱。
           </p>
         </div>
 
-        <!-- 三步驟指南 -->
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-          <div class="p-4 rounded-xl bg-wood-bg border border-wood-border flex items-start gap-3">
-            <span class="w-7 h-7 rounded-full bg-wood-accent text-white text-xs font-bold flex items-center justify-center shrink-0">1</span>
-            <div class="text-sm">
-              <strong class="block text-wood-text">訂閱 YouTube 頻道</strong>
-              <span class="text-wood-muted text-xs">訂閱「吳聲硯」頻道並分享你喜歡的改編影片。</span>
-            </div>
-          </div>
-          <div class="p-4 rounded-xl bg-wood-bg border border-wood-border flex items-start gap-3">
-            <span class="w-7 h-7 rounded-full bg-wood-accent text-white text-xs font-bold flex items-center justify-center shrink-0">2</span>
-            <div class="text-sm">
-              <strong class="block text-wood-text">填寫求譜表單</strong>
-              <span class="text-wood-muted text-xs">從下拉選單選擇 43 首附譜曲目，或點歌許願新曲。</span>
-            </div>
-          </div>
-          <div class="p-4 rounded-xl bg-wood-bg border border-wood-border flex items-start gap-3">
-            <span class="w-7 h-7 rounded-full bg-wood-accent text-white text-xs font-bold flex items-center justify-center shrink-0">3</span>
-            <div class="text-sm">
-              <strong class="block text-wood-text">信箱收譜開練</strong>
-              <span class="text-wood-muted text-xs">確認後會盡快將指彈譜寄送到你的電子信箱。</span>
-            </div>
-          </div>
+        <!-- 內嵌真實 Google 表單 -->
+        <div class="bg-wood-bg rounded-2xl p-2 sm:p-4 border border-wood-border overflow-hidden">
+          <iframe
+            src="https://docs.google.com/forms/d/e/1FAIpQLSesZWDss6dPEF5yDzmw2-zZtvdHlxlAMEPeU0lZa4l1yxqFMg/viewform?embedded=true"
+            width="100%"
+            height="860"
+            frameborder="0"
+            marginheight="0"
+            marginwidth="0"
+            class="w-full rounded-xl bg-white"
+            title="吳聲硯｜指彈吉他譜索取 & 點歌許願池">
+            載入表單中…
+          </iframe>
         </div>
 
-        <!-- 真實 Google 表單內嵌區 (設定 GOOGLE_FORM_URL 後自動啟用) -->
-        <div id="google-form-embed-container" class="hidden">
-          <iframe id="google-form-iframe" src="" width="100%" height="820" frameborder="0" marginheight="0" marginwidth="0" class="rounded-xl border border-wood-border">載入中…</iframe>
-        </div>
-
-        <!-- 互動預覽版求譜表單 -->
-        <div id="mock-request-form-container" class="bg-wood-bg rounded-2xl p-5 sm:p-6 border border-wood-border space-y-5">
-          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-wood-border pb-3">
-            <h2 class="font-bold text-wood-text flex items-center gap-2">
-              <i data-lucide="clipboard-list" class="w-5 h-5 text-wood-accent"></i> 求譜與點歌表單（互動預覽版）
-            </h2>
-            <span class="text-xs text-wood-muted bg-white px-2.5 py-1 rounded-md border border-wood-border">
-              已載入全部 43 首可索取指彈譜曲目
-            </span>
-          </div>
-
-          <form onsubmit="handleMockFormSubmit(event)" class="space-y-4">
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label class="block text-sm font-medium text-wood-text mb-1">你的稱呼 / YouTube 顯示名稱 *</label>
-                <input type="text" id="req-name" required placeholder="方便核對訂閱紀錄"
-                       class="w-full px-4 py-2.5 rounded-xl bg-white border border-wood-border text-sm focus:outline-none focus:border-wood-accent">
-              </div>
-              <div>
-                <label class="block text-sm font-medium text-wood-text mb-1">接收樂譜的 E-mail 信箱 *</label>
-                <input type="email" id="req-email" required placeholder="example@gmail.com"
-                       class="w-full px-4 py-2.5 rounded-xl bg-white border border-wood-border text-sm focus:outline-none focus:border-wood-accent">
-              </div>
-            </div>
-
-            <div>
-              <label class="block text-sm font-medium text-wood-text mb-1">選擇想索取的指彈譜曲目 *</label>
-              <select id="req-song-select" class="w-full px-4 py-2.5 rounded-xl bg-white border border-wood-border text-sm focus:outline-none focus:border-wood-accent">
-                <!-- 由 JS 自動填入所有 hasTab: true 的歌曲 + 許願點歌選項 -->
-              </select>
-            </div>
-
-            <div>
-              <label class="block text-sm font-medium text-wood-text mb-1">想說的話 / 許願點歌備註</label>
-              <textarea id="req-note" rows="3" placeholder="歡迎留下你想許願的新歌，或是對編曲的想法..."
-                        class="w-full px-4 py-2.5 rounded-xl bg-white border border-wood-border text-sm focus:outline-none focus:border-wood-accent"></textarea>
-            </div>
-
-            <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3">
-              <p class="text-xs text-wood-muted">
-                <strong>提示：</strong>日後建立好 Google 表單，只要將嵌入網址貼入程式碼中的 <code class="bg-white px-1.5 py-0.5 rounded border">GOOGLE_FORM_URL</code> 即可直接替換此區塊。
-              </p>
-              <button type="submit" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-wood-accent hover:bg-wood-accentHover text-white font-bold text-sm shadow transition">
-                送出求譜申請
-              </button>
-            </div>
-          </form>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== 視圖 5：關於頻道 (#about) ==================== -->
-    <section id="view-about" class="hidden fade-in space-y-6">
-      <div class="bg-wood-surface rounded-2xl p-5 sm:p-8 border border-wood-border shadow-sm space-y-6">
-        <div class="flex flex-col sm:flex-row items-center gap-6 border-b border-wood-border pb-6">
-          <div class="w-24 h-24 rounded-full bg-wood-accent text-white flex items-center justify-center shadow-md shrink-0">
-            <i data-lucide="music" class="w-10 h-10"></i>
-          </div>
-          <div class="text-center sm:text-left space-y-2">
-            <h1 class="text-2xl font-bold text-wood-text">關於吳聲硯｜指彈吉他 Fingerstyle &amp; Life</h1>
-            <p class="text-sm text-wood-muted">Fingerstyle Guitar・Music・Travel</p>
-            <div class="flex flex-wrap justify-center sm:justify-start gap-2 pt-1">
-              <span class="px-3 py-1 rounded-full bg-wood-subtle text-xs font-medium text-wood-text">木吉他指彈改編</span>
-              <span class="px-3 py-1 rounded-full bg-wood-subtle text-xs font-medium text-wood-text">動態六線譜示範</span>
-              <span class="px-3 py-1 rounded-full bg-wood-subtle text-xs font-medium text-wood-text">22 處旅遊足跡</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="space-y-4 text-wood-text/90 leading-relaxed text-sm sm:text-base">
-          <p>
-            嗨，我是<strong>吳聲硯</strong>！歡迎來到我的個人吉他作品集與旅行日誌網站。
-          </p>
-          <p>
-            從 2018 年開始在 YouTube 上分享木吉他 Fingerstyle 改編至今，累積了 72 支公開演奏與動態製譜影片，也認識了超過 1,590 位同樣熱愛吉他的訂閱朋友。除了室內錄音外，我也喜歡背著木吉他走進校園草坪、吹著海風的漁港、城市巷弄，甚至帶去金門與日本鎌倉留下琴聲紀錄。
-          </p>
-          <p>
-            未來這裡也會陸續加入更多<strong>「旅遊影片與生活隨筆 ＋ 自彈木吉他背景配樂」</strong>，讓每一段旋律都保有當時的溫度與風景。歡迎透過「求譜許願池」索取樂譜，或到「琴聲地圖」探索各地的演奏！
-          </p>
-        </div>
-
-        <div class="pt-2">
-          <a href="https://www.youtube.com/channel/UCMQ-fkl-9HyYbDKI02YbKtA" target="_blank" rel="noopener noreferrer"
-             class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#FF0000] hover:bg-[#D90000] text-white text-sm font-bold shadow transition">
-            <i data-lucide="youtube" class="w-5 h-5"></i> 前往吳聲硯的 YouTube 頻道
+        <!-- 手機瀏覽器備援連結 -->
+        <div class="text-center pt-1">
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSesZWDss6dPEF5yDzmw2-zZtvdHlxlAMEPeU0lZa4l1yxqFMg/viewform"
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium text-wood-accent hover:text-wood-accentHover hover:underline">
+            <span>若手機瀏覽器無法顯示表單，點此在新視窗開啟 →</span>
           </a>
         </div>
       </div>
@@ -697,7 +557,7 @@
         <span>© 2026 吳聲硯｜指彈吉他 Fingerstyle &amp; Life. All rights reserved.</span>
       </div>
       <div class="flex flex-wrap items-center justify-center gap-5">
-        <a href="#home" onclick="navigateTo('home'); return false;" class="hover:text-wood-accent transition">所有作品</a>
+        <a href="#home" onclick="navigateTo('home'); return false;" class="hover:text-wood-accent transition">全部作品</a>
         <a href="#request" onclick="navigateTo('request'); return false;" class="hover:text-wood-accent transition">求譜許願池</a>
         <a href="#map" onclick="navigateTo('map'); return false;" class="hover:text-wood-accent transition">琴聲地圖</a>
         <a href="https://www.youtube.com/channel/UCMQ-fkl-9HyYbDKI02YbKtA" target="_blank" rel="noopener noreferrer" class="hover:text-wood-accent transition">YouTube 頻道</a>
@@ -716,133 +576,133 @@
   <!-- ==================== JavaScript 完整資料庫與核心邏輯 ==================== -->
   <script>
     /**
-     * ============================================================================
-     * 【設定區】日後更新新影片、旅遊照片或 Google 表單時，只需修改這個區塊
-     *
-     * 每首歌曲支援的選填欄位說明：
-     * - notes: "編曲與彈奏心得"
-     * - travelNote: "地點介紹與旅途隨筆（可寫長文）"
-     * - photos: [ { url: "images/你的照片.jpg", caption: "照片下方圖說解釋" } ]
-     * ============================================================================
+     * 選用：若未來想開啟網站內嵌 GitHub Giscus 留言板，可在此填入 repoId 與 categoryId
      */
-    const GOOGLE_FORM_URL = "";
+    const GISCUS_CONFIG = {
+      repo: "SyWu2026/fingerstylife",
+      repoId: "",
+      category: "Announcements",
+      categoryId: ""
+    };
 
     const CATEGORIES = [
-      "全部",
+      "全部作品",
       "華語流行",
       "動漫配樂",
-      "台語搖滾經典",
-      "日韓劇與電影配樂",
-      "歐美與搖滾經典",
-      "最近彈什麼",
-      "旅遊與生活"
+      "西洋／影劇",
+      "最近彈什麼系列"
     ];
 
-    // 完整 72 支公開影片資料庫（含 43 份可索取指彈譜、22 支動態指彈譜、22 處旅遊足跡）
+    /**
+     * 完整 71 首公開作品資料庫（已整合最新觀看次數與詳細發布日期）
+     * 若要幫某首歌加外景隨筆或照片，可新增選填欄位：
+     * travelNote: "地點介紹與心情文字",
+     * photos: [ { url: "images/photo1.jpg", caption: "照片說明" } ]
+     */
     const SONGS_DATA = [
-      { id: "mG33gbVZcPM", title: "鄧紫棋G.E.M(多遠都要在一起) Fingerstyle guitar cover", artist: "鄧紫棋 G.E.M.", category: "華語流行", hasTab: false, hasDynamicTab: false, loc: null },
-      { id: "C4PNMKUC4jk", title: "WANDS (直到世界的盡頭) Fingerstyle guitar cover", artist: "WANDS", category: "動漫配樂", hasTab: false, hasDynamicTab: false, loc: "新竹市 清華大學大草坪", shortLoc: "新竹・清大草坪", lat: 24.7915, lng: 120.9935 },
-      { id: "EGRO_vlX0uU", title: "莫文蔚Karen Mok (慢慢喜歡你) Fingerstyle guitar cover", artist: "莫文蔚 Karen Mok", category: "華語流行", hasTab: false, hasDynamicTab: false, loc: "桃園市 中壢區 中福里", shortLoc: "桃園・中壢中福里", lat: 24.9658, lng: 121.2248 },
-      { id: "rxYrhZtkD1Q", title: "五月天-洗衣機 Fingerstyle guitar cover", artist: "五月天 Mayday", category: "華語流行", hasTab: false, hasDynamicTab: false, loc: null },
-      {
-        id: "B6q5vw2XxEI",
-        title: "茄子蛋(浪子回頭) 吉他 Fingerstyle cover [附指彈譜]",
-        artist: "茄子蛋 EggPlantEgg",
-        category: "台語搖滾經典",
-        hasTab: true,
-        hasDynamicTab: false,
-        ytComments: 673,
-        loc: null,
-        notes: "Cover 神曲〈浪子回頭〉，獻給為了生活工作而打拼的朋友。\n\n指彈譜已編完成，只要訂閱我的頻道並分享這支影片，透過求譜表單留下 E-mail 我就會盡快將譜寄給你！"
-      },
-      { id: "9nP78ZuXog4", title: "七里香(周杰倫) 吉他 Fingerstyle cover [附指彈譜]", artist: "周杰倫 Jay Chou", category: "華語流行", hasTab: true, hasDynamicTab: false, loc: "新竹市 南寮漁港", shortLoc: "新竹・南寮漁港", lat: 24.8492, lng: 120.9298 },
-      { id: "dYCFXS2J8CU", title: "滅火器(長途夜車 Southbound Night Bus) Fingerstyle guitar cover[附指彈譜]", artist: "滅火器 Fire EX.", category: "台語搖滾經典", hasTab: true, hasDynamicTab: false, loc: "新竹市 公車轉運站", shortLoc: "新竹・公車轉運站", lat: 24.8007, lng: 120.9723 },
-      {
-        id: "ytTkEwuSpX4",
-        title: "茄子蛋(浪流連) 吉他 Fingerstyle cover [附指彈譜]",
-        artist: "茄子蛋 EggPlantEgg",
-        category: "台語搖滾經典",
-        hasTab: true,
-        hasDynamicTab: false,
-        loc: "新竹市 豆腐岩河濱",
-        shortLoc: "新竹・豆腐岩河濱",
-        lat: 24.8195,
-        lng: 121.0235,
-        notes: "Cover 茄子蛋台語經典，不論詞曲 MV 都令人有許多的感觸。嘗試用木吉他詮釋這首經典歌曲，包含後半段困難的電吉他 Solo 部分！\n\n也祝所有人都能不用再為愛情來浪流連，包含我自己！",
-        travelNote: "特別感謝攝影手朱浩綸協助掌鏡，在頭前溪豆腐岩河濱捕捉夕陽與河岸的畫面。"
-      },
-      { id: "kzNvkI1dfaM", title: "陳奕迅Eason Chan (十年 Decades) Fingerstyle guitar cover [附指彈譜]", artist: "陳奕迅 Eason Chan", category: "華語流行", hasTab: true, hasDynamicTab: false, loc: null },
-      { id: "EYy_rHNaNt8", title: "滅火器 (晚安台灣 Goodnight Formosa) Fingerstyle guitar cover [附指彈譜]", artist: "滅火器 Fire EX.", category: "台語搖滾經典", hasTab: true, hasDynamicTab: false, loc: "台北市 101", shortLoc: "台北・101", lat: 25.0339, lng: 121.5645 },
-      { id: "dCnE-tuH-3s", title: "Lady Gaga, Bradley Cooper-Shallow Fingerstyle guitar cover (Play in C)", artist: "Lady Gaga, Bradley Cooper", category: "日韓劇與電影配樂", hasTab: false, hasDynamicTab: false, loc: "新竹市 香山濕地", shortLoc: "新竹・香山濕地", lat: 24.7775, lng: 120.9135 },
+      { id: "5enI4Worj6U", title: "最近彈什麼 EP9-盧廣仲 (太陽與地球) 吉他 指彈 Fingerstyle guitar cover", date: "2026.12.03", views: 185, category: "最近彈什麼系列", hasTab: false, hasDynamicTab: false },
+      { id: "_3fmToKhyEU", title: "ONE OK ROCK (Wherever you are) Fingerstyle guitar tab", date: "2026.06.06", views: 61, category: "動漫配樂", hasTab: false, hasDynamicTab: true },
+      { id: "m7ynGT4w_rU", title: "滅火器 (長途夜車) 指彈 tab 譜", date: "2025.01.02", views: 1101, category: "華語流行", hasTab: false, hasDynamicTab: true },
+      { id: "9eamnHtQ4kc", title: "最近彈什麼EP8-ONE OK ROCK (Wherever you are) [Tabs] Fingerstyle guitar cover", date: "2024.07.07", views: 257, category: "最近彈什麼系列", hasTab: true, hasDynamicTab: false },
+      { id: "RXnKwr-QuJU", title: "朱康(穩穩地走) 指彈吉他 Fingerstyle guitar cover", date: "2024.01.10", views: 821, category: "華語流行", hasTab: false, hasDynamicTab: false },
+      { id: "98rthzJePSo", title: "汪蘇瀧 (有點甜) Fingerstyle guitar 吉他指彈[附吉他譜]", date: "2023.07.27", views: 948, category: "華語流行", hasTab: true, hasDynamicTab: false },
+      { id: "0kuZ2P9JORk", title: "WANDS(直到世界的盡頭) Fingerstyle guitar tabs 吉他指彈", date: "2023.01.29", views: 8151, category: "動漫配樂", hasTab: false, hasDynamicTab: true },
+      { id: "6hpPCAXTFiA", title: "陳勢安、畢書盡 (勢在必行) 吉他指彈 Fingerstyle guitar cover", date: "2022.11.26", views: 3744, category: "華語流行", hasTab: false, hasDynamicTab: false },
+      { id: "H4KXWe9cn5Q", title: "謝震廷 (你的行李) 指彈tab譜", date: "2022.11.06", views: 912, category: "華語流行", hasTab: false, hasDynamicTab: true },
+      { id: "jKx2dK8q904", title: "告五人 (好不容易) 吉他指彈 Fingerstyle guitar cover", date: "2022.10.02", views: 3553, category: "華語流行", hasTab: false, hasDynamicTab: false },
+      { id: "D0t5iRpqLJM", title: "Aimer (殘響散歌) 鬼滅之刃遊郭篇 主題曲 fingerstyle 吉他指彈 [附tab譜]", date: "2022.04.03", views: 1740, category: "動漫配樂", hasTab: true, hasDynamicTab: true },
+      { id: "MgR8IjbF4-I", title: "進擊の巨人OP1 紅蓮の弓矢 (guren no yumiya) Fingerstyle guitar tabs", date: "2022.02.20", views: 579, category: "動漫配樂", hasTab: false, hasDynamicTab: true },
+      { id: "rMTVh6wMGTU", title: "사랑의 불시착 愛的迫降OST- Yerin Baek (Here I Am Again) 吉他指彈 Fingerstyle guitar cover", date: "2022.02.14", views: 2540, category: "西洋／影劇", hasTab: false, hasDynamicTab: false },
+      { id: "WAwz4Jg6Jr4", title: "Attack on Titan Final Season ED 悪魔の子Akuma no Ko Fingerstyle guitar cover [TABs]", date: "2022.02.05", views: 773, category: "動漫配樂", hasTab: true, hasDynamicTab: false },
+      { id: "Lsimaze05e0", title: "韋禮安 (如果可以) 指彈tab譜", date: "2022.01.09", views: 1757, category: "華語流行", hasTab: false, hasDynamicTab: true },
+      { id: "NbiyNjpHf5s", title: "韋禮安 (如果可以 Red scarf) 吉他指彈 Fingerstyle guitar cover [附指彈譜]", date: "2021.12.30", views: 5303, category: "華語流行", hasTab: true, hasDynamicTab: false },
+      { id: "1CYCC8Tn3UY", title: "魷魚遊戲 오징어게임 Squid Game (Way Back then) Fingerstyle guitar cover", date: "2021.12.30", views: 1019, category: "西洋／影劇", hasTab: false, hasDynamicTab: false },
+      { id: "9czg48A-ScM", title: "黃明志Ft小花 (牆外) Fingerstyle guitar cover", date: "2021.12.11", views: 4219, category: "華語流行", hasTab: false, hasDynamicTab: false, location: "台灣 福建省 金門縣", lat: 24.4493, lng: 118.3767, region: "north" },
+      { id: "rtPi3qzRdWI", title: "最近彈什麼EP7-鬼滅之刃OP lisa (明け星) clip Fingerstyle guitar cover [Tabs]", date: "2021.10.06", views: 1017, category: "最近彈什麼系列", hasTab: true, hasDynamicTab: true },
+      { id: "6ESwC9hg3wc", title: "仁醫 JIN 片尾曲 MISIA (逢いたくていま) Fingerstyle guitar cover", date: "2021.09.22", views: 3033, category: "西洋／影劇", hasTab: false, hasDynamicTab: false },
+      { id: "9_QranZdJ7k", title: "筷子兄弟(父親) 吉他指彈 tab 譜", date: "2021.08.08", views: 1106, category: "華語流行", hasTab: false, hasDynamicTab: true },
+      { id: "X6zikRWqktk", title: "逃跑計畫 (夜空中最亮的星) 吉他 指彈 Fingerstyle guitar cover", date: "2021.07.30", views: 3894, category: "華語流行", hasTab: false, hasDynamicTab: false },
+      { id: "xnDzR1WrY_M", title: "阿肆 (熱愛105℃的你) 吉他指彈 cover [附指彈譜]", date: "2021.06.26", views: 2300, category: "華語流行", hasTab: true, hasDynamicTab: false },
+      { id: "XlRnnIyQhcs", title: "蕭煌奇 feat. 茄子蛋 (寫一條歌，寫你我爾爾) 指彈吉他 cover [附前奏譜]", date: "2021.06.14", views: 1708, category: "華語流行", hasTab: true, hasDynamicTab: true },
+      { id: "mbve7lL_P9M", title: "最近彈什麼EP6-灌籃高手OP (君が好きだと叫びたい) Fingerstyle guitar", date: "2021.05.31", views: 606, category: "最近彈什麼系列", hasTab: false, hasDynamicTab: false, location: "日本 神奈川縣鎌倉市 鎌倉高校前", lat: 35.3067, lng: 139.5005, region: "japan" },
+      { id: "WIhCFiWTwDg", title: "韋禮安 (因為是你 Just Stay with Me) 火神的眼淚OP 吉他指彈 cover [附指彈譜]", date: "2021.05.23", views: 3378, category: "華語流行", hasTab: true, hasDynamicTab: false },
+      { id: "PNmfFep6Odk", title: "動力火車 (我很好騙) 吉他指彈 Fingerstyle guitar cover", date: "2021.05.15", views: 4801, category: "華語流行", hasTab: false, hasDynamicTab: false },
+      { id: "JcnOtuZuk1E", title: "進擊の巨人 Attack on Titan Season 3 OP-Red Swan Fingerstyle guitar cover [TABs]", date: "2021.04.18", views: 1412, category: "動漫配樂", hasTab: true, hasDynamicTab: false, location: "新竹市 清華大學 大草坪", lat: 24.7947, lng: 120.9932, region: "hsinchu" },
+      { id: "AxduT79nwlY", title: "八三夭831(我不需要每一個人都愛我) 吉他指彈 Fingerstyle guitar cover [附指彈譜]", date: "2021.04.11", views: 2652, category: "華語流行", hasTab: true, hasDynamicTab: false },
+      { id: "VpAhKk8pQwQ", title: "告五人(在這座城市遺失了你) Fingerstyle guitar 吉他指彈 cover [附指彈譜]", date: "2021.03.20", views: 4977, category: "華語流行", hasTab: true, hasDynamicTab: false, location: "新竹市 東區 市政府", lat: 24.8066, lng: 120.9687, region: "hsinchu" },
+      { id: "Ns4jMY3kWqE", title: "Attack on Titan OST- You See Big Girl/T:T/Vogel Im Käfig Fingerstyle guitar cover [Tabs]", date: "2021.03.05", views: 4948, category: "動漫配樂", hasTab: true, hasDynamicTab: true },
+      { id: "czWDKzTAkpk", title: "梁靜茹(勇氣) 吉他指彈tab譜", date: "2021.02.14", views: 2121, category: "華語流行", hasTab: false, hasDynamicTab: true },
+      { id: "4A40vNWkses", title: "進擊的巨人 紅蓮的弓矢(guren no yumiya) Fingerstyle guitar cover [Free tabs]", date: "2021.02.11", views: 1838, category: "動漫配樂", hasTab: true, hasDynamicTab: false },
+      { id: "U7_ByOb8dcY", title: "LiSA (炎)鬼滅の刃-無限列車編 主題曲 Fingerstyle guitar cover", date: "2021.02.01", views: 2598, category: "動漫配樂", hasTab: false, hasDynamicTab: false, location: "新竹市 清華大學 生科 竹林", lat: 24.7925, lng: 120.9922, region: "hsinchu" },
+      { id: "IlLWHvKG1sY", title: "最近彈什麼EP5-黃鴻升(不屑) Fingerstyle guitar cover", date: "2020.12.19", views: 2059, category: "最近彈什麼系列", hasTab: false, hasDynamicTab: true },
+      { id: "u0GuQ5nKiDk", title: "盧廣仲(刻在我心底的名字) Fingerstyle guitar cover [附指彈譜]", date: "2020.12.04", views: 6255, category: "華語流行", hasTab: true, hasDynamicTab: false },
+      { id: "cl-inA0vixE", title: "逃跑計畫 (一萬次悲傷) 吉他 Fingerstyle cover", date: "2020.11.07", views: 5108, category: "華語流行", hasTab: false, hasDynamicTab: false },
+      { id: "QMMFnd_5Jik", title: "最近彈什麼EP4-阿冗(與我無關) Fingerstyle guitar cover", date: "2020.10.09", views: 1369, category: "最近彈什麼系列", hasTab: false, hasDynamicTab: false },
+      { id: "pN1YnAG58as", title: "最近彈甚麼EP3-隔壁老樊(多想在平庸的生活擁抱你) Fingerstyle guitar cover[附指彈譜]", date: "2020.10.03", views: 2034, category: "最近彈什麼系列", hasTab: true, hasDynamicTab: true, location: "桃園市 中壢區 中原大學外老宅", lat: 24.9575, lng: 121.2407, region: "north" },
+      { id: "w9ilhP60AnA", title: "最近彈什麼EP2-黃鴻升(扛得住) Fingerstyle guitar cover [附指彈譜]", date: "2020.09.30", views: 2992, category: "最近彈什麼系列", hasTab: true, hasDynamicTab: true },
+      { id: "CYWin5AjIi4", title: "最近彈什麼EP1-滅火器FireEx 曾經瘋狂 Fingerstyle guitar cover [附指彈譜]", date: "2020.09.16", views: 2125, category: "最近彈什麼系列", hasTab: true, hasDynamicTab: true },
+      { id: "7z-lvYIwLHc", title: "Beyond(海闊天空) 吉他指彈 尾段solo tab譜", date: "2020.08.05", views: 2627, category: "華語流行", hasTab: false, hasDynamicTab: true },
+      { id: "jmnay1sKLA4", title: "G.E.M. 鄧紫棋 feat 周興哲 (別勉強) 吉他 Fingerstyle cover [附指彈譜]", date: "2020.07.25", views: 5042, category: "華語流行", hasTab: true, hasDynamicTab: false, location: "新竹市 新竹公園 裝置藝術", lat: 24.8012, lng: 120.9788, region: "hsinchu" },
+      { id: "UeMtKzIJ1FM", title: "動力火車(永遠不再)-做工的人片尾曲 指彈吉他cover", date: "2020.06.24", views: 7568, category: "華語流行", hasTab: false, hasDynamicTab: false },
+      { id: "0x6pCmzzpYU", title: "Beyond (海闊天空) Fingerstyle guitar cover Play in C [附指彈譜]", date: "2020.06.06", views: 6361, category: "華語流行", hasTab: true, hasDynamicTab: false, location: "新竹市 北區 南寮海邊", lat: 24.8495, lng: 120.9235, region: "hsinchu" },
+      { id: "5t7FPx2G3sw", title: "五月天 (洗衣機) 吉他指彈tab譜", date: "2020.05.10", views: 3010, category: "華語流行", hasTab: false, hasDynamicTab: true },
+      { id: "-Few6OjfGIk", title: "Gaho(가호)-開始(시작) Beginning 梨泰院Itaewon Class OST Fingerstyle guitar cover", date: "2020.04.17", views: 4153, category: "西洋／影劇", hasTab: false, hasDynamicTab: false, location: "新竹市 香山區 客雅大道", lat: 24.7918, lng: 120.9505, region: "hsinchu" },
+      { id: "LnVGId0swdE", title: "伍佰(Last Dance) 吉他指彈tab譜", date: "2020.04.04", views: 5893, category: "華語流行", hasTab: false, hasDynamicTab: true },
+      { id: "AvAiv0b_VUE", title: "八三夭 feat.孫盛希(想見你 Someday or One day) 吉他指彈tab譜", date: "2020.04.03", views: 4255, category: "華語流行", hasTab: false, hasDynamicTab: true },
+      { id: "oXM_M1Qrz3Q", title: "想見你 x Someday or Oneday x Last Dance Fingerstyle guitar cover[附指彈譜]", date: "2020.03.19", views: 11000, category: "華語流行", hasTab: true, hasDynamicTab: false, location: "新竹市 清華大學 醫環系廣場", lat: 24.7912, lng: 120.9918, region: "hsinchu" },
+      { id: "K2knEDAftXo", title: "邱振哲(太陽) 吉他 Fingerstyle guitar cover [附指彈譜]", date: "2020.03.01", views: 9966, category: "華語流行", hasTab: true, hasDynamicTab: false, location: "新竹市 東區 Highlight 文具店", lat: 24.8045, lng: 120.9715, region: "hsinchu" },
+      { id: "Y479uFY6tF4", title: "G.E.M 鄧紫棋 (平凡天使) Fingerstyle guitar cover", date: "2020.02.07", views: 10000, category: "華語流行", hasTab: false, hasDynamicTab: false },
+      { id: "jFpmt83a-F0", title: "Wiz Khalifa (See You Again) Fingerstyle guitar cover-tribute to Kobe Bryant", date: "2020.01.27", views: 4811, category: "西洋／影劇", hasTab: false, hasDynamicTab: false },
+      { id: "RPbhw9fpSho", title: "陳奕迅 (讓我留在你身邊) Fingerstyle guitar cover [附指彈譜]", date: "2020.01.25", views: 7173, category: "華語流行", hasTab: true, hasDynamicTab: false, location: "新竹市東區 護城河", lat: 24.8038, lng: 120.9698, region: "hsinchu" },
+      { id: "s5GvkqTFfKk", title: "Mayday 五月天 Blue 20th (溫柔 Tenderness) Fingerstyle guitar cover [附指彈譜]", date: "2020.01.18", views: 9354, category: "華語流行", hasTab: true, hasDynamicTab: false },
+      { id: "cm0rBdeo4M0", title: "Naomi Scott - Speechless Fingerstyle Guitar Cover", date: "2019.12.19", views: 4700, category: "西洋／影劇", hasTab: false, hasDynamicTab: false, location: "新北市 瑞芳區金瓜石 斜坡索道", lat: 25.1095, lng: 121.8576, region: "north" },
+      { id: "hKqnAX0cjeg", title: "RADWIMPS(愛にできることはまだあるかい) Fingerstyle guitar cover play in G", date: "2019.09.29", views: 5296, category: "動漫配樂", hasTab: false, hasDynamicTab: false, location: "新竹市 清華大學醫環館頂樓", lat: 24.7910, lng: 120.9915, region: "hsinchu" },
+      { id: "kQ1C1OMLdFk", title: "理想混蛋Bestards(不是因為天氣晴朗才愛你) Fingerstyle guitar cover [附指彈譜]", date: "2019.09.13", views: 10000, category: "華語流行", hasTab: true, hasDynamicTab: false, location: "桃園市 龍潭區 太平紅橋", lat: 24.8358, lng: 121.2425, region: "north" },
+      { id: "QiPOR4sZaW0", title: "阿拉丁 Aladdin-A whole new world Fingerstyle guitar cover [tabs]", date: "2019.06.10", views: 3437, category: "西洋／影劇", hasTab: true, hasDynamicTab: true },
       {
         id: "fmEH1zs6I9I",
         title: "謝震廷Eli Hsieh (你的行李) 吉他 Fingerstyle cover[附指彈譜]",
-        artist: "謝震廷 Eli Hsieh",
+        date: "2019.05.27",
+        views: 17000,
         category: "華語流行",
         hasTab: true,
         hasDynamicTab: false,
-        loc: null,
         notes: "最遺憾且可惜的是，我愛妳，這三個字始終沒有裝進妳的行李（妳的心裡）。\n\n改編自謝震廷 Eli Hsieh〈你的行李 feat. 徐靖玟〉，特別感謝錄音攝影中信、場地提供偉甫與冠宏、吉他校閱文瑞。"
       },
-      { id: "QiPOR4sZaW0", title: "阿拉丁 Aladdin-A whole new world Fingerstyle guitar cover [tabs]", artist: "Disney Aladdin", category: "日韓劇與電影配樂", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "kQ1C1OMLdFk", title: "理想混蛋Bestards(不是因為天氣晴朗才愛你) Fingerstyle guitar cover [附指彈譜]", artist: "理想混蛋 Bestards", category: "華語流行", hasTab: true, hasDynamicTab: false, loc: "桃園市 龍潭區 太平紅橋", shortLoc: "桃園・太平紅橋", lat: 24.8421, lng: 121.2389 },
-      { id: "hKqnAX0cjeg", title: "RADWIMPS(愛にできることはまだあるかい) Fingerstyle guitar cover play in G", artist: "RADWIMPS", category: "動漫配樂", hasTab: false, hasDynamicTab: false, loc: "新竹市 清華大學醫環館頂樓", shortLoc: "新竹・清大醫環館頂樓", lat: 24.7938, lng: 120.9912 },
-      { id: "cm0rBdeo4M0", title: "Naomi Scott - Speechless Fingerstyle Guitar Cover", artist: "Naomi Scott", category: "日韓劇與電影配樂", hasTab: false, hasDynamicTab: false, loc: "新北市 瑞芳區金瓜石 斜坡索道", shortLoc: "新北・金瓜石斜坡索道", lat: 25.1142, lng: 121.8595 },
-      { id: "s5GvkqTFfKk", title: "Mayday 五月天 Blue 20th (溫柔 Tenderness) Fingerstyle guitar cover [附指彈譜]", artist: "五月天 Mayday", category: "華語流行", hasTab: true, hasDynamicTab: false, loc: null },
-      { id: "RPbhw9fpSho", title: "陳奕迅 (讓我留在你身邊) Fingerstyle guitar cover [附指彈譜]", artist: "陳奕迅 Eason Chan", category: "華語流行", hasTab: true, hasDynamicTab: false, loc: "新竹市東區 護城河", shortLoc: "新竹・東區護城河", lat: 24.8035, lng: 120.9702 },
-      { id: "jFpmt83a-F0", title: "Wiz Khalifa (See You Again) Fingerstyle guitar cover-tribute to Kobe Bryant", artist: "Wiz Khalifa", category: "歐美與搖滾經典", hasTab: false, hasDynamicTab: false, loc: null },
-      { id: "Y479uFY6tF4", title: "G.E.M 鄧紫棋 (平凡天使) Fingerstyle guitar cover", artist: "鄧紫棋 G.E.M.", category: "華語流行", hasTab: false, hasDynamicTab: false, loc: null },
-      { id: "K2knEDAftXo", title: "邱振哲(太陽) 吉他 Fingerstyle cover [附指彈譜]", artist: "邱振哲", category: "華語流行", hasTab: true, hasDynamicTab: false, loc: "新竹市 東區 Highlight 文具店", shortLoc: "新竹・Highlight 文具店", lat: 24.8048, lng: 120.9718 },
-      { id: "oXM_M1Qrz3Q", title: "想見你 x Someday or Oneday x Last Dance Fingerstyle guitar cover[附指彈譜]", artist: "八三夭 x 孫盛希 x 伍佰", category: "華語流行", hasTab: true, hasDynamicTab: false, loc: "新竹市 清華大學 醫環系廣場", shortLoc: "新竹・清大醫環系廣場", lat: 24.7936, lng: 120.9915 },
-      { id: "AvAiv0b_VUE", title: "八三夭 feat.孫盛希(想見你 Someday or One day) 吉他指彈tab譜", artist: "八三夭 feat. 孫盛希", category: "華語流行", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "LnVGId0swdE", title: "伍佰(Last Dance) 吉他指彈tab譜", artist: "伍佰 Wu Bai", category: "台語搖滾經典", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "-Few6OjfGIk", title: "Gaho(가호)-開始(시작) Beginning 梨泰院Itaewon Class OST Fingerstyle guitar cover", artist: "Gaho", category: "日韓劇與電影配樂", hasTab: false, hasDynamicTab: false, loc: "新竹市 香山區 客雅大道", shortLoc: "新竹・客雅大道", lat: 24.7955, lng: 120.9522 },
-      { id: "5t7FPx2G3sw", title: "五月天 (洗衣機) 吉他指彈tab譜", artist: "五月天 Mayday", category: "華語流行", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "0x6pCmzzpYU", title: "Beyond (海闊天空) Fingerstyle guitar cover Play in C [附指彈譜]", artist: "Beyond", category: "歐美與搖滾經典", hasTab: true, hasDynamicTab: false, loc: "新竹市 北區 南寮海邊", shortLoc: "新竹・南寮海邊", lat: 24.8515, lng: 120.9255 },
-      { id: "UeMtKzIJ1FM", title: "動力火車(永遠不再)-做工的人片尾曲 指彈吉他cover", artist: "動力火車", category: "台語搖滾經典", hasTab: false, hasDynamicTab: false, loc: null },
-      { id: "jmnay1sKLA4", title: "G.E.M. 鄧紫棋 feat 周興哲 (別勉強) 吉他 Fingerstyle cover [附指彈譜]", artist: "鄧紫棋 feat. 周興哲", category: "華語流行", hasTab: true, hasDynamicTab: false, loc: "新竹市 新竹公園 裝置藝術", shortLoc: "新竹・新竹公園", lat: 24.8012, lng: 120.9788 },
-      { id: "7z-lvYIwLHc", title: "Beyond(海闊天空) 吉他指彈 尾段solo tab譜", artist: "Beyond", category: "歐美與搖滾經典", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "CYWin5AjIi4", title: "最近彈什麼EP1-滅火器FireEx 曾經瘋狂 Fingerstyle guitar cover [附指彈譜]", artist: "滅火器 Fire EX.", category: "台語搖滾經典", series: "最近彈什麼", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "w9ilhP60AnA", title: "最近彈什麼EP2-黃鴻升(扛得住) Fingerstyle guitar cover [附指彈譜]", artist: "黃鴻升", category: "華語流行", series: "最近彈什麼", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "pN1YnAG58as", title: "最近彈甚麼EP3-隔壁老樊(多想在平庸的生活擁抱你) Fingerstyle guitar cover[附指彈譜]", artist: "隔壁老樊", category: "華語流行", series: "最近彈什麼", hasTab: true, hasDynamicTab: true, loc: "桃園市 中壢區 中原大學外老宅", shortLoc: "桃園・中原大學外老宅", lat: 24.9575, lng: 121.2412 },
-      { id: "QMMFnd_5Jik", title: "最近彈什麼EP4-阿冗(與我無關) Fingerstyle guitar cover", artist: "阿冗", category: "華語流行", series: "最近彈什麼", hasTab: false, hasDynamicTab: false, loc: null },
-      { id: "cl-inA0vixE", title: "逃跑計畫 (一萬次悲傷) 吉他 Fingerstyle cover", artist: "逃跑計畫", category: "華語流行", hasTab: false, hasDynamicTab: false, loc: null },
-      { id: "u0GuQ5nKiDk", title: "盧廣仲(刻在我心底的名字) Fingerstyle guitar cover [附指彈譜]", artist: "盧廣仲 Crowd Lu", category: "華語流行", hasTab: true, hasDynamicTab: false, loc: null },
-      { id: "IlLWHvKG1sY", title: "最近彈什麼EP5-黃鴻升(不屑) Fingerstyle guitar cover", artist: "黃鴻升", category: "華語流行", series: "最近彈什麼", hasTab: false, hasDynamicTab: true, loc: null },
-      { id: "U7_ByOb8dcY", title: "LiSA (炎)鬼滅の刃-無限列車編 主題曲 Fingerstyle guitar cover", artist: "LiSA", category: "動漫配樂", hasTab: false, hasDynamicTab: false, loc: "新竹市 清華大學 生科 竹林", shortLoc: "新竹・清大生科竹林", lat: 24.7928, lng: 120.9905 },
-      { id: "4A40vNWkses", title: "進擊的巨人 紅蓮的弓矢(guren no yumiya) Fingerstyle guitar cover [Free tabs]", artist: "Linked Horizon", category: "動漫配樂", hasTab: true, hasDynamicTab: false, loc: null },
-      { id: "czWDKzTAkpk", title: "梁靜茹(勇氣) 吉他指彈tab譜", artist: "梁靜茹", category: "華語流行", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "Ns4jMY3kWqE", title: "Attack on Titan OST- You See Big Girl/T:T/Vogel Im Käfig Fingerstyle guitar cover [Tabs]", artist: "澤野弘之 Hiroyuki Sawano", category: "動漫配樂", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "VpAhKk8pQwQ", title: "告五人(在這座城市遺失了你) Fingerstyle guitar 吉他指彈 cover [附指彈譜]", artist: "告五人 Accusefive", category: "華語流行", hasTab: true, hasDynamicTab: false, loc: "新竹市 東區 市政府", shortLoc: "新竹・東區市政府", lat: 24.8068, lng: 120.9688 },
-      { id: "AxduT79nwlY", title: "八三夭831(我不需要每一個人都愛我) 吉他指彈 Fingerstyle guitar cover [附指彈譜]", artist: "八三夭 831", category: "華語流行", hasTab: true, hasDynamicTab: false, loc: null },
-      { id: "JcnOtuZuk1E", title: "進擊の巨人 Attack on Titan Season 3 OP-Red Swan Fingerstyle guitar cover [TABs]", artist: "YOSHIKI feat. HYDE", category: "動漫配樂", hasTab: true, hasDynamicTab: false, loc: "新竹市 清華大學 大草坪", shortLoc: "新竹・清大草坪", lat: 24.7918, lng: 120.9938 },
-      { id: "PNmfFep6Odk", title: "動力火車 (我很好騙) 吉他指彈 Fingerstyle guitar cover", artist: "動力火車", category: "華語流行", hasTab: false, hasDynamicTab: false, loc: null },
-      { id: "WIhCFiWTwDg", title: "韋禮安 (因為是你 Just Stay with Me) 火神的眼淚OP 吉他指彈 cover [附指彈譜]", artist: "韋禮安 WeiBird", category: "華語流行", hasTab: true, hasDynamicTab: false, loc: null },
-      { id: "mbve7lL_P9M", title: "最近彈什麼EP6-灌籃高手OP (君が好きだと叫びたい) Fingerstyle guitar", artist: "BAAD", category: "動漫配樂", series: "最近彈什麼", hasTab: false, hasDynamicTab: false, loc: "日本 神奈川縣鎌倉市 鎌倉高校前", shortLoc: "日本・鎌倉高校前", lat: 35.3067, lng: 139.5015 },
-      { id: "XlRnnIyQhcs", title: "蕭煌奇 feat. 茄子蛋 (寫一條歌，寫你我爾爾) 指彈吉他 cover [附前奏譜]", artist: "蕭煌奇 feat. 茄子蛋", category: "台語搖滾經典", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "xnDzR1WrY_M", title: "阿肆 (熱愛105℃的你) 吉他指彈 cover [附指彈譜]", artist: "阿肆", category: "華語流行", hasTab: true, hasDynamicTab: false, loc: null },
-      { id: "X6zikRWqktk", title: "逃跑計畫 (夜空中最亮的星) 吉他 指彈 Fingerstyle guitar cover", artist: "逃跑計畫", category: "華語流行", hasTab: false, hasDynamicTab: false, loc: null },
-      { id: "9_QranZdJ7k", title: "筷子兄弟(父親) 吉他指彈 tab 譜", artist: "筷子兄弟", category: "華語流行", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "6ESwC9hg3wc", title: "仁醫 JIN 片尾曲 MISIA (逢いたくていま) Fingerstyle guitar cover", artist: "MISIA", category: "日韓劇與電影配樂", hasTab: false, hasDynamicTab: false, loc: null },
-      { id: "rtPi3qzRdWI", title: "最近彈什麼EP7-鬼滅之刃OP lisa (明け星) clip Fingerstyle guitar cover [Tabs]", artist: "LiSA", category: "動漫配樂", series: "最近彈什麼", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "1CYCC8Tn3UY", title: "魷魚遊戲 오징어게임 Squid Game (Way Back then) Fingerstyle guitar cover", artist: "Jung Jae-il", category: "日韓劇與電影配樂", hasTab: false, hasDynamicTab: false, loc: null },
-      { id: "9czg48A-ScM", title: "黃明志Ft小花 (牆外) Fingerstyle guitar cover", artist: "黃明志 feat. 小花", category: "華語流行", hasTab: false, hasDynamicTab: false, loc: "台灣 福建省 金門縣", shortLoc: "金門縣", lat: 24.4493, lng: 118.3767 },
-      { id: "NbiyNjpHf5s", title: "韋禮安 (如果可以 Red scarf) 吉他指彈 Fingerstyle guitar cover [附指彈譜]", artist: "韋禮安 WeiBird", category: "華語流行", hasTab: true, hasDynamicTab: false, loc: null },
-      { id: "Lsimaze05e0", title: "韋禮安 (如果可以) 指彈tab譜", artist: "韋禮安 WeiBird", category: "華語流行", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "WAwz4Jg6Jr4", title: "Attack on Titan Final Season ED 悪魔の子Akuma no Ko Fingerstyle guitar cover [TABs]", artist: "ヒグチアイ Ai Higuchi", category: "動漫配樂", hasTab: true, hasDynamicTab: false, loc: null },
-      { id: "rMTVh6wMGTU", title: "사랑의 불시착 愛的迫降OST- Yerin Baek (Here I Am Again) 吉他指彈 Fingerstyle guitar cover", artist: "Yerin Baek", category: "日韓劇與電影配樂", hasTab: false, hasDynamicTab: false, loc: null },
-      { id: "MgR8IjbF4-I", title: "進擊の巨人OP1 紅蓮の弓矢 (guren no yumiya) Fingerstyle guitar tabs", artist: "Linked Horizon", category: "動漫配樂", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "D0t5iRpqLJM", title: "Aimer (殘響散歌) 鬼滅之刃遊郭篇 主題曲 fingerstyle 吉他指彈 [附tab譜]", artist: "Aimer", category: "動漫配樂", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "jKx2dK8q904", title: "告五人 (好不容易) 吉他指彈 Fingerstyle guitar cover", artist: "告五人 Accusefive", category: "華語流行", hasTab: false, hasDynamicTab: false, loc: null },
-      { id: "H4KXWe9cn5Q", title: "謝震廷 (你的行李) 指彈tab譜", artist: "謝震廷 Eli Hsieh", category: "華語流行", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "6hpPCAXTFiA", title: "陳勢安、畢書盡 (勢在必行) 吉他指彈 Fingerstyle guitar cover", artist: "陳勢安 & 畢書盡", category: "華語流行", hasTab: false, hasDynamicTab: false, loc: null },
-      { id: "0kuZ2P9JORk", title: "WANDS(直到世界的盡頭) Fingerstyle guitar tabs 吉他指彈", artist: "WANDS", category: "動漫配樂", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "98rthzJePSo", title: "汪蘇瀧 (有點甜) Fingerstyle guitar 吉他指彈[附吉他譜]", artist: "汪蘇瀧", category: "華語流行", hasTab: true, hasDynamicTab: false, loc: null },
-      { id: "RXnKwr-QuJU", title: "朱康(穩穩地走) 指彈吉他 Fingerstyle guitar cover", artist: "朱康", category: "華語流行", hasTab: false, hasDynamicTab: false, loc: null },
-      { id: "9eamnHtQ4kc", title: "最近彈什麼EP8-ONE OK ROCK (Wherever you are) [Tabs] Fingerstyle guitar cover", artist: "ONE OK ROCK", category: "歐美與搖滾經典", series: "最近彈什麼", hasTab: true, hasDynamicTab: false, loc: null },
-      { id: "m7ynGT4w_rU", title: "滅火器 (長途夜車) 指彈 tab 譜", artist: "滅火器 Fire EX.", category: "台語搖滾經典", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "_3fmToKhyEU", title: "ONE OK ROCK (Wherever you are) Fingerstyle guitar tab", artist: "ONE OK ROCK", category: "歐美與搖滾經典", hasTab: true, hasDynamicTab: true, loc: null },
-      { id: "5enI4Worj6U", title: "最近彈什麼 EP9-盧廣仲 (太陽與地球) 吉他 指彈 Fingerstyle guitar cover", artist: "盧廣仲 Crowd Lu", category: "華語流行", series: "最近彈什麼", hasTab: false, hasDynamicTab: false, loc: null }
+      { id: "dCnE-tuH-3s", title: "Lady Gaga, Bradley Cooper-Shallow Fingerstyle guitar cover (Play in C)", date: "2019.03.18", views: 5285, category: "西洋／影劇", hasTab: false, hasDynamicTab: false, location: "新竹市 香山濕地", lat: 24.7695, lng: 120.9135, region: "hsinchu" },
+      { id: "EYy_rHNaNt8", title: "滅火器 (晚安台灣 Goodnight Formosa) Fingerstyle guitar cover [附指彈譜]", date: "2019.02.01", views: 5076, category: "華語流行", hasTab: true, hasDynamicTab: false, location: "台北市 101", lat: 25.0339, lng: 121.5645, region: "north" },
+      { id: "kzNvkI1dfaM", title: "陳奕迅Eason Chan (十年 Decades) Fingerstyle guitar cover [附指彈譜]", date: "2019.01.19", views: 6969, category: "華語流行", hasTab: true, hasDynamicTab: false },
+      {
+        id: "ytTkEwuSpX4",
+        title: "茄子蛋(浪流連) 吉他 Fingerstyle cover [附指彈譜]",
+        date: "2018.12.09",
+        views: 11000,
+        category: "華語流行",
+        hasTab: true,
+        hasDynamicTab: false,
+        location: "新竹市 豆腐岩河濱",
+        lat: 24.8195,
+        lng: 121.0235,
+        region: "hsinchu",
+        notes: "Cover 茄子蛋台語經典，不論詞曲 MV 都令人有許多的感觸。嘗試用木吉他詮釋這首經典歌曲，包含後半段困難的電吉他 Solo 部分！\n\n也祝所有人都能不用再為愛情來浪流連，包含我自己！",
+        travelNote: "特別感謝攝影手朱浩綸協助掌鏡，在頭前溪豆腐岩河濱捕捉夕陽與河岸的畫面。"
+      },
+      { id: "dYCFXS2J8CU", title: "滅火器(長途夜車 Southbound Night Bus) Fingerstyle guitar cover[附指彈譜]", date: "2018.11.10", views: 6438, category: "華語流行", hasTab: true, hasDynamicTab: false, location: "新竹市 公車轉運站", lat: 24.8008, lng: 120.9728, region: "hsinchu" },
+      { id: "9nP78ZuXog4", title: "七里香(周杰倫) 吉他 Fingerstyle cover [附指彈譜]", date: "2018.10.14", views: 8419, category: "華語流行", hasTab: true, hasDynamicTab: false, location: "新竹市 南寮漁港", lat: 24.8482, lng: 120.9278, region: "hsinchu" },
+      {
+        id: "B6q5vw2XxEI",
+        title: "茄子蛋(浪子回頭) 吉他 Fingerstyle cover [附指彈譜]",
+        date: "2018.09.16",
+        views: 20000,
+        category: "華語流行",
+        hasTab: true,
+        hasDynamicTab: false,
+        notes: "Cover 神曲〈浪子回頭〉，獻給為了生活工作而打拼的朋友。\n\n指彈譜已編完成，只要到求譜許願池留下 E-mail 我就會盡快將譜寄給你！"
+      },
+      { id: "rxYrhZtkD1Q", title: "五月天-洗衣機 Fingerstyle guitar cover", date: "2018.05.13", views: 5605, category: "華語流行", hasTab: false, hasDynamicTab: false },
+      { id: "EGRO_vlX0uU", title: "莫文蔚Karen Mok (慢慢喜歡你) Fingerstyle guitar cover", date: "2018.04.08", views: 6363, category: "華語流行", hasTab: false, hasDynamicTab: false, location: "桃園市 中壢區 中福里", lat: 24.9725, lng: 121.2295, region: "north" },
+      { id: "C4PNMKUC4jk", title: "WANDS (直到世界的盡頭) Fingerstyle guitar cover", date: "2018.03.24", views: 9552, category: "動漫配樂", hasTab: false, hasDynamicTab: false, location: "新竹市 清華大學大草坪", lat: 24.7945, lng: 120.9935, region: "hsinchu" },
+      { id: "mG33gbVZcPM", title: "鄧紫棋G.E.M(多遠都要在一起) Fingerstyle guitar cover", date: "2018.02.14", views: 9303, category: "華語流行", hasTab: false, hasDynamicTab: false }
     ];
 
     /**
@@ -850,25 +710,23 @@
      * 【應用程式狀態與核心邏輯】
      * ============================================================================
      */
-    let currentCategory = "全部";
+    let currentCategory = "全部作品";
+    let currentSort = "newest";
     let currentPage = 1;
     const ITEMS_PER_PAGE = 12;
     let currentSong = null;
 
-    // 三大主題篩選狀態
     const quickFilters = {
       hasTab: false,
       hasDynamicTab: false,
       outdoor: false
     };
 
-    // Leaflet 地圖實例與圖釘字典
     let acousticMap = null;
     const mapMarkers = {};
 
     window.addEventListener("DOMContentLoaded", () => {
-      initGoogleFormConfig();
-      populateRequestSongSelect();
+      renderHeroStatsAndQuickPills();
       renderCategoryButtons();
       renderMapLocationsList();
       handleRoute();
@@ -876,28 +734,50 @@
       if (window.lucide) lucide.createIcons();
     });
 
-    function initGoogleFormConfig() {
-      if (GOOGLE_FORM_URL && GOOGLE_FORM_URL.trim() !== "") {
-        document.getElementById("google-form-embed-container").classList.remove("hidden");
-        document.getElementById("google-form-iframe").src = GOOGLE_FORM_URL;
-        document.getElementById("mock-request-form-container").classList.add("hidden");
-      }
-    }
+    // 自動計算並渲染統計膠囊與三大主題篩選按鈕
+    function renderHeroStatsAndQuickPills() {
+      const totalCount = SONGS_DATA.length;
+      const tabCount = SONGS_DATA.filter(s => s.hasTab).length;
+      const dynamicTabCount = SONGS_DATA.filter(s => s.hasDynamicTab).length;
+      const outdoorCount = SONGS_DATA.filter(s => s.location && s.location.trim() !== "").length;
 
-    function populateRequestSongSelect() {
-      const select = document.getElementById("req-song-select");
-      const tabSongs = SONGS_DATA.filter(s => s.hasTab);
-      const optionsHtml = tabSongs.map(s =>
-        `<option value="${escapeHtml(s.title)}">${escapeHtml(s.title)}</option>`
-      ).join("");
-      select.innerHTML = optionsHtml + `<option value="許願點歌（尚未製譜的曲目）">我想許願點歌（請在下方備註填寫歌名）</option>`;
+      document.getElementById("hero-stats-pills").innerHTML = `
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-wood-subtle text-wood-text text-xs font-bold">
+          🎵 ${totalCount} 首公開作品
+        </span>
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-bold">
+          📄 ${tabCount} 份可索取指彈譜
+        </span>
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-50 text-sky-800 border border-sky-200 text-xs font-bold">
+          🎬 ${dynamicTabCount} 支動態指彈譜
+        </span>
+        <button onclick="navigateTo('map')" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 text-xs font-bold transition">
+          📍 ${outdoorCount} 處旅遊足跡 →
+        </button>
+      `;
+
+      document.getElementById("quick-filter-pills").innerHTML = `
+        <span class="text-xs font-bold text-wood-muted mr-0.5">主題篩選：</span>
+        <button type="button" id="pill-hasTab" onclick="toggleQuickFilter('hasTab')"
+                class="px-3.5 py-2 rounded-xl border border-wood-border bg-wood-bg text-wood-text text-xs sm:text-sm font-medium transition flex items-center gap-1.5 hover:border-wood-accent">
+          <span>📄</span> <span>可索取指彈譜 (${tabCount})</span>
+        </button>
+        <button type="button" id="pill-hasDynamicTab" onclick="toggleQuickFilter('hasDynamicTab')"
+                class="px-3.5 py-2 rounded-xl border border-wood-border bg-wood-bg text-wood-text text-xs sm:text-sm font-medium transition flex items-center gap-1.5 hover:border-wood-accent">
+          <span>🎬</span> <span>動態指彈譜 (${dynamicTabCount})</span>
+        </button>
+        <button type="button" id="pill-outdoor" onclick="toggleQuickFilter('outdoor')"
+                class="px-3.5 py-2 rounded-xl border border-wood-border bg-wood-bg text-wood-text text-xs sm:text-sm font-medium transition flex items-center gap-1.5 hover:border-wood-accent">
+          <span>📍</span> <span>旅遊足跡 (${outdoorCount})</span>
+        </button>
+      `;
     }
 
     // Hash 路由控制
     function handleRoute() {
       const hash = window.location.hash || "#home";
 
-      ["view-home", "view-map", "view-article", "view-request", "view-about"].forEach(id => {
+      ["view-home", "view-map", "view-article", "view-request"].forEach(id => {
         document.getElementById(id).classList.add("hidden");
       });
 
@@ -918,7 +798,6 @@
         }
       }
 
-      // 離開文章頁時停止播放聲音
       const iframe = document.getElementById("article-iframe");
       if (iframe) iframe.src = "";
 
@@ -929,9 +808,6 @@
         document.getElementById("view-map").classList.remove("hidden");
         highlightNav("nav-map");
         initOrRefreshMap();
-      } else if (hash === "#about") {
-        document.getElementById("view-about").classList.remove("hidden");
-        highlightNav("nav-about");
       } else {
         document.getElementById("view-home").classList.remove("hidden");
         highlightNav("nav-home");
@@ -966,7 +842,7 @@
           tap: !isMobile
         }).setView([24.82, 121.05], 10);
 
-      L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
           attribution: '&copy; OpenStreetMap contributors',
           maxZoom: 18
         }).addTo(acousticMap);
@@ -979,24 +855,24 @@
           popupAnchor: [0, -14]
         });
 
-        const outdoorSongs = SONGS_DATA.filter(s => s.loc && s.lat && s.lng);
+        const outdoorSongs = SONGS_DATA.filter(s => s.location && s.lat && s.lng);
         outdoorSongs.forEach(song => {
           const thumbUrl = `https://i.ytimg.com/vi/${song.id}/hqdefault.jpg`;
           const popupHtml = `
             <div class="bg-white">
-              <div class="relative aspect-video bg-[#2C241E]">
+              <div class="relative aspect-video bg-[#2C221E]">
                 <img src="${thumbUrl}" alt="${escapeHtml(song.title)}"
-                     onerror="this.onerror=null; this.src='https://placehold.co/320x180/3A2E28/FAF6F0?text=Fingerstyle';"
+                     onerror="this.onerror=null; this.src='https://placehold.co/320x180/3A2E28/FAF7F2?text=Fingerstyle';"
                      class="w-full h-full object-cover">
                 <span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-black/75 text-white text-[10px] font-bold">
-                  📍 ${escapeHtml(song.loc)}
+                  📍 ${escapeHtml(song.location)}
                 </span>
               </div>
               <div class="p-3.5 space-y-2">
-                <div class="text-[11px] font-bold text-[#9A5B25]">${escapeHtml(song.category)} ${song.hasTab ? '・📄 可索取譜' : ''}</div>
-                <div class="font-bold text-xs text-[#2C241E] leading-snug line-clamp-2">${escapeHtml(song.title)}</div>
+                <div class="text-[11px] font-bold text-[#8B5A2B]">${escapeHtml(song.category)}・${escapeHtml(song.date)}</div>
+                <div class="font-bold text-xs text-[#2C221E] leading-snug line-clamp-2">${escapeHtml(song.title)}</div>
                 <button onclick="navigateTo('song/${song.id}')"
-                        class="w-full py-1.5 px-3 rounded-lg bg-[#9A5B25] hover:bg-[#7C471B] text-white text-xs font-bold transition cursor-pointer">
+                        class="w-full py-1.5 px-3 rounded-lg bg-[#8B5A2B] hover:bg-[#6F451E] text-white text-xs font-bold transition cursor-pointer">
                   開啟文章與影片 →
                 </button>
               </div>
@@ -1027,10 +903,10 @@
       if (!acousticMap) return;
       if (region === "hsinchu") {
         acousticMap.flyTo([24.805, 120.965], 12, { duration: 1.0 });
-      } else if (region === "north_kinmen") {
+      } else if (region === "north") {
         acousticMap.flyTo([24.85, 120.20], 7, { duration: 1.0 });
-      } else if (region === "kamakura") {
-        acousticMap.flyTo([35.3067, 139.5015], 15, { duration: 1.2 });
+      } else if (region === "japan") {
+        acousticMap.flyTo([35.3067, 139.5005], 15, { duration: 1.2 });
         if (mapMarkers["mbve7lL_P9M"]) {
           setTimeout(() => mapMarkers["mbve7lL_P9M"].openPopup(), 600);
         }
@@ -1051,12 +927,12 @@
 
     function renderMapLocationsList() {
       const container = document.getElementById("map-locations-list");
-      const outdoorSongs = SONGS_DATA.filter(s => s.loc);
+      const outdoorSongs = SONGS_DATA.filter(s => s.location);
       container.innerHTML = outdoorSongs.map(s => `
         <div onclick="focusMapPin('${s.id}')"
              class="p-3.5 rounded-xl bg-wood-bg hover:bg-wood-subtle border border-wood-border cursor-pointer transition flex items-start justify-between gap-2 group">
           <div class="min-w-0 space-y-1">
-            <div class="text-xs font-bold text-wood-accent truncate">📍 ${escapeHtml(s.loc)}</div>
+            <div class="text-xs font-bold text-wood-accent truncate">📍 ${escapeHtml(s.location)}</div>
             <div class="text-xs font-medium text-wood-text group-hover:text-wood-accent transition line-clamp-1">${escapeHtml(s.title)}</div>
           </div>
           <button onclick="event.stopPropagation(); navigateTo('song/${s.id}')"
@@ -1068,13 +944,13 @@
     }
 
     function jumpToSongOnMap() {
-      if (!currentSong || !currentSong.loc) return;
+      if (!currentSong || !currentSong.location) return;
       const targetId = currentSong.id;
       window.location.hash = "map";
       setTimeout(() => initOrRefreshMap(targetId), 100);
     }
 
-    // ==================== 首頁分類與三大主題篩選邏輯 ====================
+    // ==================== 首頁分類、多標籤篩選與動態排序邏輯 ====================
     function toggleQuickFilter(key) {
       quickFilters[key] = !quickFilters[key];
       const pill = document.getElementById(`pill-${key}`);
@@ -1108,8 +984,7 @@
     }
 
     function getCategoryCount(cat) {
-      if (cat === "全部") return SONGS_DATA.length;
-      if (cat === "最近彈什麼") return SONGS_DATA.filter(s => s.series === "最近彈什麼" || s.category === "最近彈什麼").length;
+      if (cat === "全部作品") return SONGS_DATA.length;
       return SONGS_DATA.filter(s => s.category === cat).length;
     }
 
@@ -1117,6 +992,12 @@
       currentCategory = cat;
       currentPage = 1;
       renderCategoryButtons();
+      renderSongsGrid();
+    }
+
+    function handleSortChange() {
+      currentSort = document.getElementById("sort-select").value;
+      currentPage = 1;
       renderSongsGrid();
     }
 
@@ -1140,46 +1021,52 @@
     }
 
     function resetFilters() {
-      currentCategory = "全部";
+      currentCategory = "全部作品";
+      currentSort = "newest";
       currentPage = 1;
       document.getElementById("search-input").value = "";
+      document.getElementById("sort-select").value = "newest";
       document.getElementById("clear-search-btn").classList.add("hidden");
 
       ["hasTab", "hasDynamicTab", "outdoor"].forEach(key => {
         quickFilters[key] = false;
         const pill = document.getElementById(`pill-${key}`);
-        pill.classList.add("bg-wood-bg", "text-wood-text", "border-wood-border");
-        pill.classList.remove("bg-wood-accent", "text-white", "border-wood-accent", "font-bold", "shadow-sm");
+        if (pill) {
+          pill.classList.add("bg-wood-bg", "text-wood-text", "border-wood-border");
+          pill.classList.remove("bg-wood-accent", "text-white", "border-wood-accent", "font-bold", "shadow-sm");
+        }
       });
 
       renderCategoryButtons();
       renderSongsGrid();
     }
 
+    function parseDateValue(dateStr) {
+      return Number(String(dateStr || "0").replace(/\D/g, "")) || 0;
+    }
+
+    function formatViews(num) {
+      return Number(num || 0).toLocaleString("zh-TW");
+    }
+
     function renderSongsGrid() {
       const query = document.getElementById("search-input").value.trim().toLowerCase();
 
+      // 1. 篩選符合條件的曲目
       const filtered = SONGS_DATA.filter(song => {
         if (quickFilters.hasTab && !song.hasTab) return false;
         if (quickFilters.hasDynamicTab && !song.hasDynamicTab) return false;
-        if (quickFilters.outdoor && !song.loc) return false;
+        if (quickFilters.outdoor && !song.location) return false;
 
-        if (currentCategory !== "全部") {
-          if (currentCategory === "最近彈什麼") {
-            if (song.series !== "最近彈什麼" && song.category !== "最近彈什麼") return false;
-          } else if (song.category !== currentCategory) {
-            return false;
-          }
+        if (currentCategory !== "全部作品" && song.category !== currentCategory) {
+          return false;
         }
 
         if (query) {
           const searchable = [
             song.title,
-            song.artist,
             song.category,
-            song.series || "",
-            song.loc || "",
-            song.shortLoc || "",
+            song.location || "",
             song.notes || "",
             song.travelNote || "",
             song.hasDynamicTab ? "動態指彈譜 tab" : ""
@@ -1189,14 +1076,26 @@
         return true;
       });
 
+      // 2. 針對目前篩選後的結果進行動態排序
+      const sorted = [...filtered].sort((a, b) => {
+        if (currentSort === "popular") {
+          return (b.views || 0) - (a.views || 0);
+        } else if (currentSort === "oldest") {
+          return parseDateValue(a.date) - parseDateValue(b.date);
+        } else {
+          // newest (預設最新發布)
+          return parseDateValue(b.date) - parseDateValue(a.date);
+        }
+      });
+
       const grid = document.getElementById("songs-grid");
       const emptyState = document.getElementById("empty-state");
       const paginationEl = document.getElementById("pagination-controls");
       const countEl = document.getElementById("result-count");
 
-      countEl.textContent = `顯示 ${filtered.length} / 共 ${SONGS_DATA.length} 筆作品`;
+      countEl.textContent = `顯示 ${sorted.length} / 共 ${SONGS_DATA.length} 筆作品`;
 
-      if (filtered.length === 0) {
+      if (sorted.length === 0) {
         grid.innerHTML = "";
         paginationEl.innerHTML = "";
         emptyState.classList.remove("hidden");
@@ -1206,28 +1105,28 @@
 
       emptyState.classList.add("hidden");
 
-      const totalPages = Math.ceil(filtered.length / ITEMS_PER_PAGE);
+      const totalPages = Math.ceil(sorted.length / ITEMS_PER_PAGE);
       if (currentPage > totalPages) currentPage = totalPages;
       const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
-      const pageItems = filtered.slice(startIndex, startIndex + ITEMS_PER_PAGE);
+      const pageItems = sorted.slice(startIndex, startIndex + ITEMS_PER_PAGE);
 
       grid.innerHTML = pageItems.map(song => {
         const thumbUrl = `https://i.ytimg.com/vi/${song.id}/hqdefault.jpg`;
         const defaultNote = song.notes
           ? song.notes.replace(/\n+/g, " ")
-          : song.loc
-            ? `於「${song.loc}」取景拍攝的木吉他指彈改編作品，點擊觀看影片與旅途筆記。`
+          : song.location
+            ? `於「${song.location}」取景拍攝的木吉他指彈改編作品，點擊觀看影片與旅途筆記。`
             : song.hasDynamicTab
               ? `內含同步動態六線譜（TAB）的指彈示範影片，點擊即可跟譜視奏練習。`
-              : `改編自 ${song.artist} 的木吉他獨奏作品，點擊查看完整演奏影片與編曲筆記。`;
+              : `木吉他指彈獨奏改編作品，點擊查看完整演奏影片與筆記。`;
 
         return `
           <article onclick="navigateTo('song/${song.id}')"
                    class="group bg-wood-surface rounded-2xl border border-wood-border shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-200 overflow-hidden cursor-pointer flex flex-col">
             <!-- 縮圖區塊 -->
-            <div class="relative aspect-video bg-[#2C241E] overflow-hidden">
+            <div class="relative aspect-video bg-[#2C221E] overflow-hidden">
               <img src="${thumbUrl}" alt="${escapeHtml(song.title)}" loading="lazy"
-                   onerror="this.onerror=null; this.src='https://placehold.co/640x360/3A2E28/FAF6F0?text=Fingerstyle+Guitar';"
+                   onerror="this.onerror=null; this.src='https://placehold.co/640x360/3A2E28/FAF7F2?text=Fingerstyle+Guitar';"
                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
               <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition flex items-center justify-center">
                 <div class="w-11 h-11 rounded-full bg-wood-accent/95 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition">
@@ -1236,15 +1135,15 @@
               </div>
               <!-- 左上角分類標籤 -->
               <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-black/70 backdrop-blur-sm text-white text-[11px] font-medium">
-                ${song.series ? song.series : song.category}
+                ${escapeHtml(song.category)}
               </span>
               <!-- 左下角旅遊地點標籤 -->
-              ${song.loc ? `
-                <span class="absolute bottom-2.5 left-2.5 max-w-[48%] truncate px-2.5 py-0.5 rounded-md bg-amber-950/85 backdrop-blur-sm text-amber-100 text-[11px] font-bold shadow">
-                  📍 ${escapeHtml(song.shortLoc || song.loc)}
+              ${song.location ? `
+                <span class="absolute bottom-2.5 left-2.5 max-w-[50%] truncate px-2.5 py-0.5 rounded-md bg-amber-950/85 backdrop-blur-sm text-amber-100 text-[11px] font-bold shadow">
+                  📍 ${escapeHtml(song.location)}
                 </span>
               ` : ''}
-              <!-- 右下角樂譜徽章 (動態譜與可索取譜皆清楚標示) -->
+              <!-- 右下角樂譜徽章 -->
               <div class="absolute bottom-2.5 right-2.5 flex items-center gap-1">
                 ${song.hasDynamicTab ? `
                   <span class="px-2 py-0.5 rounded-md bg-sky-600/95 text-white text-[11px] font-bold shadow">
@@ -1261,26 +1160,31 @@
 
             <!-- 卡片文字區塊 -->
             <div class="p-5 flex-grow flex flex-col justify-between space-y-3">
-              <div class="space-y-1.5">
-                <div class="flex items-center justify-between text-[11px] text-wood-muted">
-                  <span class="font-medium text-wood-accent truncate">${escapeHtml(song.artist)}</span>
-                  ${song.ytComments ? `<span class="text-wood-muted shrink-0">💬 ${song.ytComments} 則留言</span>` : ''}
+              <div class="space-y-2">
+                <!-- 日期與觀看次數列 -->
+                <div class="flex items-center justify-between text-[11px] text-wood-muted font-medium">
+                  <span class="inline-flex items-center gap-1">
+                    <i data-lucide="calendar" class="w-3 h-3 text-wood-accent"></i> ${escapeHtml(song.date)}
+                  </span>
+                  <span class="inline-flex items-center gap-1">
+                    <i data-lucide="eye" class="w-3 h-3 text-wood-accent"></i> ${formatViews(song.views)} 次觀看
+                  </span>
                 </div>
+
                 <h2 class="font-bold text-base text-wood-text group-hover:text-wood-accent transition line-clamp-2 leading-snug">
                   ${escapeHtml(song.title)}
                 </h2>
-                <p class="text-xs text-wood-muted line-clamp-2 leading-relaxed pt-1">
+                <p class="text-xs text-wood-muted line-clamp-2 leading-relaxed">
                   ${escapeHtml(defaultNote)}
                 </p>
               </div>
 
               <div class="pt-3 border-t border-wood-border/70 flex items-center justify-between gap-2">
                 <div class="flex items-center gap-1.5 truncate">
-                  <span class="px-2 py-0.5 rounded bg-wood-subtle text-[10px] text-wood-muted font-medium">#${song.category}</span>
-                  ${song.hasTab ? `<span class="px-2 py-0.5 rounded bg-emerald-50 text-[10px] text-emerald-800 font-medium shrink-0">#可索取譜</span>` : ''}
+                  ${song.hasTab ? `<span class="px-2 py-0.5 rounded bg-emerald-50 text-[10px] text-emerald-800 font-bold shrink-0">📄 可索取譜</span>` : `<span class="px-2 py-0.5 rounded bg-wood-subtle text-[10px] text-wood-muted font-medium">#${escapeHtml(song.category)}</span>`}
                 </div>
                 <span class="text-xs font-bold text-wood-accent group-hover:translate-x-1 transition-transform inline-flex items-center gap-0.5 shrink-0">
-                  閱讀文章 →
+                  閱讀文章與筆記 →
                 </span>
               </div>
             </div>
@@ -1341,17 +1245,16 @@
 
       const iframe = document.getElementById("article-iframe");
       iframe.src = `https://www.youtube.com/embed/${song.id}`;
-      document.getElementById("article-direct-yt-link").href = `https://www.youtube.com/watch?v=${song.id}`;
 
       document.getElementById("article-category").textContent = song.category;
       document.getElementById("article-title").textContent = song.title;
-      document.getElementById("article-artist").textContent = `原唱 / 音樂來源：${song.artist}`;
+      document.getElementById("article-date").innerHTML = `<i data-lucide="calendar" class="w-4 h-4 text-wood-accent"></i> 發布日期：${escapeHtml(song.date)}`;
+      document.getElementById("article-views").innerHTML = `<i data-lucide="eye" class="w-4 h-4 text-wood-accent"></i> ${formatViews(song.views)} 次觀看`;
 
       // 徽章顯示邏輯
       const tabBadge = document.getElementById("article-tab-badge");
       const dynamicBadge = document.getElementById("article-dynamictab-badge");
       const dynamicBanner = document.getElementById("article-dynamictab-banner");
-      const noTabBadge = document.getElementById("article-no-tab-badge");
 
       if (song.hasTab) {
         tabBadge.classList.remove("hidden");
@@ -1367,77 +1270,66 @@
         dynamicBanner.classList.add("hidden");
       }
 
-      if (!song.hasTab && !song.hasDynamicTab) {
-        noTabBadge.classList.remove("hidden");
-      } else {
-        noTabBadge.classList.add("hidden");
-      }
-
-      // 外景地點橫幅與多張旅遊照片隨筆區塊
+      // 外景地點與旅途隨筆（嚴格遵守：無資料則不渲染任何開發者預留框）
       const locBanner = document.getElementById("article-location-banner");
       const jumpMapBtn = document.getElementById("article-jump-map-btn");
       const outdoorBadge = document.getElementById("article-outdoor-badge");
       const travelSection = document.getElementById("article-travel-section");
+      const storyTextEl = document.getElementById("travel-story-text");
       const galleryEl = document.getElementById("travel-photos-gallery");
 
-      if (song.loc || (song.photos && song.photos.length > 0) || song.travelNote) {
-        travelSection.classList.remove("hidden");
+      const hasLocation = Boolean(song.location && song.location.trim());
+      const hasTravelNote = Boolean(song.travelNote && song.travelNote.trim());
+      const hasPhotos = Array.isArray(song.photos) && song.photos.length > 0;
 
-        if (song.loc) {
-          locBanner.classList.remove("hidden");
-          jumpMapBtn.classList.remove("hidden");
-          outdoorBadge.classList.remove("hidden");
-          document.getElementById("article-location-banner-text").textContent = `外景拍攝地：${song.loc}`;
-          document.getElementById("travel-location-title").textContent = `地點介紹與風景紀錄：${song.loc}`;
-        } else {
-          locBanner.classList.add("hidden");
-          jumpMapBtn.classList.add("hidden");
-          outdoorBadge.classList.add("hidden");
-          document.getElementById("travel-location-title").textContent = "旅途與生活隨筆";
-        }
-
-        document.getElementById("travel-story-text").textContent = song.travelNote ||
-          `這支〈${song.title}〉選在「${song.loc}」取景拍攝，把現場的自然光影、空氣感與木吉他的共鳴一起收錄進畫面裡。\n\n（日後你可以在 GitHub 編輯這首歌的 travelNote 欄位，補上當時旅遊或出外景的心情故事！）`;
-
-        // 渲染多張照片與圖說，若尚未填入 photos 則顯示預留框
-        if (song.photos && song.photos.length > 0) {
-          galleryEl.innerHTML = song.photos.map(p => `
-            <figure class="bg-white rounded-xl overflow-hidden border border-wood-border shadow-sm">
-              <img src="${escapeHtml(p.url)}" alt="${escapeHtml(p.caption || song.loc || song.title)}"
-                   onerror="this.onerror=null; this.src='https://placehold.co/640x480/3A291E/FAF6F0?text=Photo';"
-                   class="w-full aspect-[4/3] object-cover">
-              ${p.caption ? `<figcaption class="p-3 text-xs text-wood-muted leading-relaxed">${escapeHtml(p.caption)}</figcaption>` : ''}
-            </figure>
-          `).join("");
-        } else {
-          galleryEl.innerHTML = `
-            <div class="sm:col-span-2 relative rounded-xl overflow-hidden border-2 border-dashed border-amber-300/80 bg-white/70 p-5 flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
-              <div class="w-12 h-12 rounded-full bg-wood-subtle text-wood-accent flex items-center justify-center shrink-0">
-                <i data-lucide="camera" class="w-6 h-6"></i>
-              </div>
-              <div class="space-y-1">
-                <div class="text-xs font-bold text-wood-text">📷 旅遊照片與圖說展示區（已就緒）</div>
-                <p class="text-xs text-wood-muted leading-relaxed">
-                  未來只要在 GitHub 上傳照片到 <code class="bg-wood-subtle px-1.5 py-0.5 rounded">images/</code> 資料夾，並在這首歌的資料加上 <code class="bg-wood-subtle px-1.5 py-0.5 rounded">photos</code> 欄位，這裡就會自動顯示多張高畫質旅遊美照與圖說解釋！
-                </p>
-              </div>
-            </div>
-          `;
-        }
+      if (hasLocation) {
+        locBanner.classList.remove("hidden");
+        jumpMapBtn.classList.remove("hidden");
+        outdoorBadge.classList.remove("hidden");
+        document.getElementById("article-location-banner-text").textContent = `外景拍攝地：${song.location}`;
       } else {
         locBanner.classList.add("hidden");
         jumpMapBtn.classList.add("hidden");
         outdoorBadge.classList.add("hidden");
+      }
+
+      // 只有當真正填寫了 travelNote 或上傳了 photos 時，才展開「外景與旅途隨筆」區塊
+      if (hasTravelNote || hasPhotos) {
+        travelSection.classList.remove("hidden");
+        document.getElementById("travel-location-title").textContent = hasLocation
+          ? `地點紀錄：${song.location}`
+          : "旅途與生活隨筆";
+
+        if (hasTravelNote) {
+          storyTextEl.textContent = song.travelNote;
+          storyTextEl.classList.remove("hidden");
+        } else {
+          storyTextEl.classList.add("hidden");
+        }
+
+        if (hasPhotos) {
+          galleryEl.innerHTML = song.photos.map(p => `
+            <figure class="bg-white rounded-xl overflow-hidden border border-wood-border shadow-sm">
+              <img src="${escapeHtml(p.url)}" alt="${escapeHtml(p.caption || song.location || song.title)}"
+                   onerror="this.onerror=null; this.src='https://placehold.co/640x480/3A291E/FAF7F2?text=Photo';"
+                   class="w-full aspect-[4/3] object-cover">
+              ${p.caption ? `<figcaption class="p-3 text-xs text-wood-muted leading-relaxed">${escapeHtml(p.caption)}</figcaption>` : ''}
+            </figure>
+          `).join("");
+          galleryEl.classList.remove("hidden");
+        } else {
+          galleryEl.classList.add("hidden");
+        }
+      } else {
         travelSection.classList.add("hidden");
       }
 
-      const defaultNotes = song.notes || `這首〈${song.title}〉改編自 ${song.artist} 的作品，以木吉他指彈（Fingerstyle）詮釋主旋律與伴奏層次。\n\n${song.hasTab ? "指彈譜已編寫完成，歡迎點擊下方按鈕前往 Google 表單索取樂譜！" : "本支影片為純演奏紀錄分享，若希望未來編寫這首曲子的指彈譜，也歡迎透過求譜許願池點歌！"}`;
+      const defaultNotes = song.notes || `這首〈${song.title}〉以木吉他指彈（Fingerstyle）重新詮釋主旋律與和聲層次。\n\n${song.hasTab ? "指彈譜已編寫完成，歡迎點擊下方按鈕前往「求譜許願池」免費索取樂譜！" : "本支影片為純演奏紀錄分享，若希望未來編寫這首曲子的指彈譜，也歡迎到「求譜許願池」留言點歌！"}`;
       document.getElementById("article-content").textContent = defaultNotes;
 
       // 標籤列
-      const tags = [song.category, song.artist];
-      if (song.series) tags.push(song.series);
-      if (song.loc) tags.push(song.loc);
+      const tags = [song.category];
+      if (hasLocation) tags.push(song.location);
       if (song.hasTab) tags.push("可索取指彈譜");
       if (song.hasDynamicTab) tags.push("動態指彈譜");
 
@@ -1447,58 +1339,58 @@
         </button>
       `).join("");
 
-      // 指彈譜索取區塊文案
+      // 索取指彈譜按鈕文案
       if (song.hasTab) {
-        document.getElementById("tab-box-heading").textContent = "指彈譜索取（本曲已附譜）";
-        document.getElementById("tab-box-desc").textContent = "訂閱 YouTube 頻道並填寫 Google 表單，系統會自動為你帶入這首曲名！";
-        document.getElementById("tab-box-btn-label").textContent = "前往 Google 表單索取此曲樂譜";
+        document.getElementById("tab-box-heading").textContent = "免費索取此曲指彈譜";
+        document.getElementById("tab-box-desc").textContent = "填寫求譜許願池表單留下信箱與曲名，收到登記後我會抽空將整理好的指彈譜寄給你！";
+        document.getElementById("tab-box-btn-label").textContent = "📄 免費索取此曲指彈譜";
       } else {
         document.getElementById("tab-box-heading").textContent = "許願敲碗此曲樂譜";
-        document.getElementById("tab-box-desc").textContent = "這支影片目前為純演奏分享，如果你也想練這首改編，歡迎到求譜許願池敲碗！";
-        document.getElementById("tab-box-btn-label").textContent = "前往許願池敲碗製譜";
+        document.getElementById("tab-box-desc").textContent = "這支影片目前為純演奏分享，如果你也想練這首改編，歡迎到求譜許願池留言敲碗！";
+        document.getElementById("tab-box-btn-label").textContent = "📄 前往求譜許願池點歌";
       }
 
-      // YouTube 原始留言連結與則數顯示
-      const ytUrl = `https://www.youtube.com/watch?v=${song.id}`;
-      document.getElementById("article-yt-comments-btn").href = ytUrl;
+      // YouTube 留言按鈕
+      document.getElementById("article-yt-comments-btn").href = `https://www.youtube.com/watch?v=${song.id}`;
 
-      if (song.ytComments) {
-        document.getElementById("yt-comments-heading").textContent = `前往 YouTube 觀看 ${song.ytComments} 則原始留言與討論`;
-        document.getElementById("yt-comments-btn-label").textContent = `前往 YouTube 查看全部 ${song.ytComments} 則留言`;
-      } else {
-        document.getElementById("yt-comments-heading").textContent = "前往 YouTube 觀看原始留言與討論";
-        document.getElementById("yt-comments-btn-label").textContent = "前往 YouTube 觀看原始留言與討論";
+      // 選用：若設定了 Giscus 參數則動態載入
+      renderOptionalGiscus(song.id);
+    }
+
+    function renderOptionalGiscus(videoId) {
+      const container = document.getElementById("giscus-container");
+      if (!GISCUS_CONFIG.repoId || !GISCUS_CONFIG.categoryId) {
+        container.classList.add("hidden");
+        container.innerHTML = "";
+        return;
       }
-
-      document.getElementById("giscus-term-preview").textContent = `#song/${song.id}`;
+      container.classList.remove("hidden");
+      container.innerHTML = "";
+      const script = document.createElement("script");
+      script.src = "https://giscus.app/client.js";
+      script.setAttribute("data-repo", GISCUS_CONFIG.repo);
+      script.setAttribute("data-repo-id", GISCUS_CONFIG.repoId);
+      script.setAttribute("data-category", GISCUS_CONFIG.category);
+      script.setAttribute("data-category-id", GISCUS_CONFIG.categoryId);
+      script.setAttribute("data-mapping", "specific");
+      script.setAttribute("data-term", `song-${videoId}`);
+      script.setAttribute("data-reactions-enabled", "1");
+      script.setAttribute("data-emit-metadata", "0");
+      script.setAttribute("data-input-position", "top");
+      script.setAttribute("data-theme", "light");
+      script.setAttribute("data-lang", "zh-TW");
+      script.crossOrigin = "anonymous";
+      script.async = true;
+      container.appendChild(script);
     }
 
     function searchByTag(tag) {
-      currentCategory = "全部";
+      currentCategory = "全部作品";
       currentPage = 1;
       renderCategoryButtons();
       document.getElementById("search-input").value = tag;
       document.getElementById("clear-search-btn").classList.remove("hidden");
       navigateTo("home");
-    }
-
-    function openRequestWithSong() {
-      if (currentSong) {
-        const select = document.getElementById("req-song-select");
-        let found = false;
-        for (let i = 0; i < select.options.length; i++) {
-          if (select.options[i].value === currentSong.title) {
-            select.selectedIndex = i;
-            found = true;
-            break;
-          }
-        }
-        if (!found) {
-          select.selectedIndex = select.options.length - 1;
-          document.getElementById("req-note").value = `想許願求譜：${currentSong.title}`;
-        }
-      }
-      navigateTo("request");
     }
 
     function copyArticleLink() {
@@ -1509,19 +1401,11 @@
       tempInput.select();
       try {
         document.execCommand("copy");
-        showToast("已複製這篇文章的獨立網址！");
+        showToast("已複製這篇文章的網址！");
       } catch (err) {
         showToast("複製失敗，請直接複製瀏覽器網址列");
       }
       document.body.removeChild(tempInput);
-    }
-
-    function handleMockFormSubmit(e) {
-      e.preventDefault();
-      const name = document.getElementById("req-name").value.trim();
-      const song = document.getElementById("req-song-select").value;
-      showToast(`感謝 ${name}！已記錄你對〈${song}〉的求譜申請`);
-      e.target.reset();
     }
 
     function escapeHtml(str) {
